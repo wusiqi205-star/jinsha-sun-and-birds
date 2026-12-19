@@ -1,0 +1,5283 @@
+{
+  "g7": {
+    "id": "g7",
+    "displayName": "太阳神鸟金饰",
+    "name": "商周太阳神鸟金饰",
+    "englishName": "Sun and Immortal Birds Gold Ornament",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金（含金量 94.2%）",
+    "dimensions": "外径 12.53，内径 5.29，厚 0.02（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "2001 年 2 月 25 日",
+    "accessionedOn": "资料暂缺",
+    "category": "金饰",
+    "form": "金箔呈圆环形，厚约零点二毫米。内圈的日轮和外圈的飞鸟由同一片金箔构成，中心与外缘之间没有接缝。",
+    "pattern": "十二道芒纹由宽收尖，顺时针弯转。四只长喙鸟引颈展翅，沿外圈逆时针环飞，鸟喙与前一只鸟的足端相接近。",
+    "craft": "捶揲、剪切、镂空和打磨。正面光亮，背面保留较粗的质感。",
+    "interpretation": "孙华从古代太阳崇拜的传统解读日、鸟同现的图像。2005 年 8 月 16 日，这件金饰的图案公布为中国文化遗产标志。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/artifact-original.png",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周太阳神鸟金饰 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161050495.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 8 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周太阳神鸟金饰",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000001"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Sun and Immortal Birds Gold Ornament",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版、出土日期、标志公布日期",
+        "date": "资料暂缺",
+        "locator": "英文列表第 8 项"
+      },
+      {
+        "author": "孙华",
+        "title": "An Ode to the Sun and Immortal Birds（节选）",
+        "platform": "成都金沙遗址博物馆",
+        "url": "https://www.jinshasitemuseum.com/site-75/info/3248",
+        "fields": "太阳崇拜的研究观点",
+        "date": "2017-10-12",
+        "locator": ""
+      },
+      {
+        "author": "新华社",
+        "title": "文明探源丨金沙遗址：太阳神鸟起飞的地方",
+        "platform": "新华网",
+        "url": "https://www.news.cn/politics/20250614/6adbadfd34fe4ac097d371a14796ff52/c.html",
+        "fields": "含金量、文化遗产标志",
+        "date": "2025-06-14",
+        "locator": ""
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "49f95000273c3f9b6f18464dbb08ac4d3554c028145c671803e3bb906c1505b1",
+      "width": 1000,
+      "height": 882,
+      "effective": 803,
+      "bounds": [
+        96,
+        36,
+        899,
+        837
+      ],
+      "resource": "1000 × 882 px · 有效长边 803 px",
+      "priority": "常规展示",
+      "supplement": "另有展柜局部实拍",
+      "maxScale": 1.0889
+    },
+    "audit": {
+      "oldSize": "外径 12.53 厘米 · 内径 5.29 厘米 · 厚 0.02 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000001",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g4": {
+    "id": "g4",
+    "displayName": "大金面具",
+    "name": "商周大金面具",
+    "englishName": "Gold Mask",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 20.5，宽 10.4，高 10.7，厚 0.08（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "面具",
+    "form": "面具呈立体人面，额部平直，颧部饱满。鼻梁自眉间高高隆起，宽耳向两侧伸展，耳垂留有穿孔。",
+    "pattern": "眉棱中央宽、两端细。镂空的双眼近菱形，眼眶下缘深凹。嘴部以一道狭长的开口表现微张的唇。",
+    "craft": "依模捶揲出面部起伏，剪切出五官和双耳，打磨正面。",
+    "interpretation": "与太阳神鸟金饰同用薄金片，这件面具却要在平面上塑出鼻梁、眉棱和面颊。两件器物呈现了金沙金工处理厚薄与起伏的不同方式。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g4.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周大金面具 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/1916102422.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 5 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周大金面具",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000002"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Gold Mask",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 5 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "a9036e700599962650ce925d2a1d683b6537232ac831de1a2433c1253f7775dd",
+      "width": 900,
+      "height": 599,
+      "effective": 885,
+      "bounds": [
+        10,
+        43,
+        895,
+        577
+      ],
+      "resource": "900 × 599 px · 有效长边 885 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0112
+    },
+    "audit": {
+      "oldSize": "长 20.5 厘米 · 宽 10.4 厘米 · 高 10.7 厘米 · 厚 0.08 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000002",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g0": {
+    "id": "g0",
+    "displayName": "金冠带",
+    "name": "商周人面鱼鸟箭纹金王冠带",
+    "englishName": "Gold Crown Band",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "外径 20.4，高 2.83，厚 0.03（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "冠带",
+    "form": "带身狭长，出土时呈条状。围合后上口略大于下口。图版将环形器物与展开的纹饰线图并置，便于逐组辨认。",
+    "pattern": "四组纹饰各含人面、鱼、鸟和箭。鱼身短宽，鸟有冠和钩喙。羽箭贯穿画面，箭头指向鱼头。",
+    "craft": "在金带表面錾刻，鱼鳞、眼和箭羽以细线表现。",
+    "interpretation": "馆方中文题名列出人面、鱼、鸟、箭四种形象。沿着带身循序看去，同一组图像反复出现，围合后没有固定的起读位置。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g0.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周人面鱼鸟箭纹金王冠带 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12143415151.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 1 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周人面鱼鸟箭纹金王冠带",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000005"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Gold Crown Band",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 1 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "馆方题名包含“人面鱼鸟箭纹”。沿用金冠带作为展览简称。",
+    "photo": {
+      "sha": "d74b33a157faf95bd0a50cc84319735e3e798020a6a355a5be363ff0608065e2",
+      "width": 1200,
+      "height": 800,
+      "effective": 1078,
+      "bounds": [
+        54,
+        118,
+        1132,
+        709
+      ],
+      "resource": "1200 × 800 px · 有效长边 1078 px",
+      "priority": "大图展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0989
+    },
+    "audit": {
+      "oldSize": "外径 20.4 厘米 · 高 2.83 厘米 · 厚 0.03 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000005",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g2": {
+    "id": "g2",
+    "displayName": "人面形金箔",
+    "name": "商周金人面像",
+    "englishName": "Face-shape Gold Foil",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 10.1，宽 8.6，厚 0.03（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "人面形饰",
+    "form": "金片上宽下窄，轮廓近弧边三角形。上端留有开口，左右两边向内卷曲，下方的尖端收成下颌。",
+    "pattern": "内卷的线条围出眉鼻和阔口。中文图录依人面解读轮廓，英文图录另将成对的卷纹描述为云雷纹。",
+    "craft": "暂未核实",
+    "interpretation": "同一处卷曲既能构成人面的一部分，也可以作为独立的卷纹来观察。中英文题名和说明保留了这两种观察角度。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g2.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周金人面像 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12145849615.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 3 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周金人面像",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000016"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Face-shape Gold Foil",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 3 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "中文图录将 10.1 厘米列作长，英文版列作高。保留中文测量名称。",
+    "photo": {
+      "sha": "14d0884a318264d825de432d480b13e38be2c2bbea9bc7f9b9a87d89425fdb52",
+      "width": 1200,
+      "height": 800,
+      "effective": 707,
+      "bounds": [
+        310,
+        52,
+        883,
+        759
+      ],
+      "resource": "1200 × 800 px · 有效长边 707 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.1142
+    },
+    "audit": {
+      "oldSize": "高 10.1 厘米 · 宽 8.6 厘米 · 厚 0.03 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000016",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g5": {
+    "id": "g5",
+    "displayName": "蛙形金箔",
+    "name": "商周蛙形金箔",
+    "englishName": "Frog-like Gold Foil",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 6.9，宽 6，厚 0.05（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "蛙形饰",
+    "form": "金片正面可辨尖头、成对的圆目和背部中脊。躯干两侧向外鼓出，细长的四肢从两边伸出再向内弯折。",
+    "pattern": "前肢向后卷，后肢向前弯，形成成对的旋纹。卷纹内侧还有一列细小的乳钉纹。",
+    "craft": "金片上刻出双眼，背部起脊。",
+    "interpretation": "馆方英文图录记录金沙曾出土八件蛙形金箔，其中两件形态完整。以单件观察四肢的卷曲，再看同类器的数量，可以了解这一题材在金沙金器中的重复出现。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g5.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周蛙形金箔 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161017567.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 6 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周蛙形金箔",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000012"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Frog-like Gold Foil",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版、同类器与背景",
+        "date": "资料暂缺",
+        "locator": "英文列表第 6 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "c0756cbae07f75084835d2c14c85b37e06a5910196724b1986e7436dabb46c5b",
+      "width": 1000,
+      "height": 666,
+      "effective": 626,
+      "bounds": [
+        208,
+        14,
+        758,
+        640
+      ],
+      "resource": "1000 × 666 px · 有效长边 626 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0439
+    },
+    "audit": {
+      "oldSize": "高 6.9 厘米 · 宽 6 厘米 · 厚 0.05 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000012",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g10": {
+    "id": "g10",
+    "displayName": "小金面具",
+    "name": "商周小金面具",
+    "englishName": "Mini Gold Mask",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 4.89 厘米，宽、高暂未核实",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "面具",
+    "form": "小型人面，圆颊圆颐。鼻梁挺起，耳廓向两侧张开。耳垂上有凹痕，从正面可见，但孔没有穿透金片。",
+    "pattern": "眉弓向外挑起，双眼镂空，呈细长的梭形。嘴部开口微弯，因而显出笑意。",
+    "craft": "依模捶揲出面部和耳廓，眼、口镂空。正面经过抛光。",
+    "interpretation": "小金面具与大金面具都以薄金塑造五官。大金面具耳垂穿通，小金面具只留凹点，细部处理并不相同。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g10.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周小金面具 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161131534.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 11 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周小金面具",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000006"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Mini Gold Mask",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 11 项"
+      }
+    ],
+    "verification": "宽、高暂未核实",
+    "notes": "中文图录记宽 0.03、高 3.6 厘米，英文图录记宽 3.6、高 0.03 厘米。两者仅长度一致，宽、高暂未核实。",
+    "photo": {
+      "sha": "8cdd096bc58dea337e37c028b4241fd4e0b99d57d9ed4ca90328146e20754697",
+      "width": 900,
+      "height": 599,
+      "effective": 734,
+      "bounds": [
+        88,
+        20,
+        822,
+        584
+      ],
+      "resource": "900 × 599 px · 有效长边 734 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0527
+    },
+    "audit": {
+      "oldSize": "长 4.89 厘米 · 宽 3.6 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000006",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g6": {
+    "id": "g6",
+    "displayName": "喇叭形金器",
+    "name": "商周卷云纹金喇叭形器",
+    "englishName": "Trumpet-shape Gold Object",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "直径 9.98，高 3，厚 0.08（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "喇叭形器",
+    "form": "器身中空，上端为带小孔的平顶，腹壁逐渐向下张开，形成喇叭形的圆口。外壁与内壁的光洁程度不同。",
+    "pattern": "三组卷云纹沿腹壁等距排列，金片在卷曲处透空。从顶孔向外看，每组卷纹占据一段弧面。",
+    "craft": "金片镂空，外表抛光，内壁未作同等处理。",
+    "interpretation": "英文图录记载，发现时金片与已锈蚀的铜器粘连。金沙还出土了外形相近的铜喇叭形器，为观察两种材料的器形提供了实物。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g6.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周卷云纹金喇叭形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161035324.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 7 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周卷云纹金喇叭形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000003"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Trumpet-shape Gold Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版、同类器与背景",
+        "date": "资料暂缺",
+        "locator": "英文列表第 7 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "4d8153a1db20ce537d006e08089d3e64671bc34c1771407e9569628b52eb2be4",
+      "width": 1000,
+      "height": 666,
+      "effective": 658,
+      "bounds": [
+        145,
+        9,
+        803,
+        649
+      ],
+      "resource": "1000 × 666 px · 有效长边 658 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0278
+    },
+    "audit": {
+      "oldSize": "高 3 厘米 · 宽 9.98 厘米 · 厚 0.08 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000003",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g8": {
+    "id": "g8",
+    "displayName": "鱼纹金带",
+    "name": "商周鱼纹金带",
+    "englishName": "Gold Belt with Fish Pattern",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "1号长 21.5，宽 2，厚 0.04 / 2号长 21.7，宽 2.1，厚 0.04（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "金带",
+    "form": "图录同一条目收录两片长条形金带。两片长度略有差异，带面平展，上边稍长，下边稍短。",
+    "pattern": "两尾鱼首朝外、尾相对，眼呈梭形，吻部前伸。鱼腹的起伏和背、腹两侧的鳍由细线区分。",
+    "craft": "錾刻与阴刻结合。",
+    "interpretation": "金冠带将鱼置于人面、鸟和箭之间，这两片金带则以双鱼构成完整单元。同一题材在带形器物上有不同的安排。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g8.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周鱼纹金带 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/1916114318.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 9 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周鱼纹金带",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000017"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Gold Belt with Fish Pattern",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 9 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "两片金带分别记录。中文所称长在英文图录中标为高。",
+    "photo": {
+      "sha": "d7eadac7a55fa287eeabbd9049a9375e60145b804817b754215f27982a56baa3",
+      "width": 1000,
+      "height": 700,
+      "effective": 891,
+      "bounds": [
+        51,
+        231,
+        942,
+        412
+      ],
+      "resource": "1000 × 700 px · 有效长边 891 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.1136
+    },
+    "audit": {
+      "oldSize": "两片分别长 21.5、21.7 厘米 · 宽 2、2.1 厘米 · 厚 0.04 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000017",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g1": {
+    "id": "g1",
+    "displayName": "拱形金器",
+    "name": "商周几字形金器",
+    "englishName": "Arch-shape Gold Object",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 17.67，宽 16.74，厚 0.05（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "几字形器",
+    "form": "上部弧线连接左右两臂，轮廓近“几”字。两边大致对称，外缘不齐，金片局部向内翻卷。",
+    "pattern": "表面素净，局部附有铜锈。外表的光泽与内壁较粗的质感形成区别。",
+    "craft": "金片捶揲成形，外表抛光。",
+    "interpretation": "馆方以“几”字概括器形，展览用“拱形”描述同一轮廓。弧面、卷边和附着物为观察薄金如何覆盖曲面提供了线索。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g1.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周几字形金器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161439255.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 2 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周几字形金器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000007"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Arch-shape Gold Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 2 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "7d9a5a9bce50d184ef17ed470dc3dd752635bc0888d33c896028caec99b669c3",
+      "width": 714,
+      "height": 758,
+      "effective": 758,
+      "bounds": [
+        0,
+        0,
+        714,
+        758
+      ],
+      "resource": "714 × 758 px · 有效长边 758 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 17.67 厘米 · 宽 16.74 厘米 · 厚 0.05 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000007",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g3": {
+    "id": "g3",
+    "displayName": "三角形金器",
+    "name": "商周三角形金器",
+    "englishName": "Triangle Gold Object",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 25.8，宽 14.8，高 0.43，厚 0.03（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "三角形器",
+    "form": "薄金片的外轮廓近三角形，一端接矩形柄部。中央有较大的三角形开口，三边保留窄幅金片。",
+    "pattern": "外缘与中央开口的边线彼此呼应。表面没有另刻花纹，局部边缘向内卷起。",
+    "craft": "金片捶揲成形，中央镂空。",
+    "interpretation": "与以镂孔刻画飞鸟的太阳神鸟金饰相比，这件金器通过开孔保留了三角形边框。金片的外形和内部空隙共同决定器物的轮廓。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g3.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周三角形金器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161425429.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 4 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周三角形金器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000009"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Triangle Gold Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 4 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "66f508a5a4fafe359adb0cc78aa4420147291ea0d282f17e30942d8c54176127",
+      "width": 969,
+      "height": 547,
+      "effective": 969,
+      "bounds": [
+        0,
+        0,
+        969,
+        547
+      ],
+      "resource": "969 × 547 px · 有效长边 969 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 25.8 厘米 · 宽 14.8 厘米 · 高 0.43 厘米 · 厚 0.03 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000009",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "g9": {
+    "id": "g9",
+    "displayName": "盒形金器",
+    "name": "商周金盒",
+    "englishName": "Case-shape Gold Object",
+    "group": "金器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "黄金",
+    "dimensions": "长 9.56，宽 3.44，高 3.4（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "盒形器",
+    "form": "金器呈椭圆柱状，顶面略拱起，侧壁较直，内部为空。开口一周的边沿略有起伏，内外表面质感不同。",
+    "pattern": "表面为素面，器壁到顶面的弧度在反光中清晰可辨。",
+    "craft": "外表抛光，内壁较粗糙。",
+    "interpretation": "馆方以“金盒”命名，说明中又提出它可能是另一件器物的端部饰件。题名描述外形，实际使用方式仍须依据装配痕迹判断。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-g9.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周金盒 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2021/7/19161118371.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 10 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 金器 / 商周金盒",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/197",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000008"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Gold / Case-shape Gold Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/336",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 10 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "66d34f52d67a578d9603c8138feb2ac57b2dd2702702c78766e4c140c3bdac22",
+      "width": 925,
+      "height": 393,
+      "effective": 925,
+      "bounds": [
+        0,
+        0,
+        925,
+        393
+      ],
+      "resource": "925 × 393 px · 有效长边 925 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 9.56 厘米 · 宽 3.44 厘米 · 高 3.4 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000008",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/goldbg"
+    }
+  },
+  "j8": {
+    "id": "j8",
+    "displayName": "玉凸缘有领璧",
+    "name": "商周有领玉牙璧",
+    "englishName": "Collared Bulged Bi Disk",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 28.4，孔径 5.3，高 2.3（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璧",
+    "form": "大型环状玉器，环面宽，中央孔较小，孔壁向上凸起成领。靠近外缘另有一个小孔。",
+    "pattern": "外缘有四组突出的齿饰，每组五齿，共二十齿。分组之间留有连续的弧形边缘。",
+    "craft": "外缘琢出成组的短齿，器身打磨细致。",
+    "interpretation": "同出金沙的另一件玉牙璧每组三齿。两者都把环缘分为四组，每组齿数却不相同，显示了同类玉璧在细节上的变化。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j8.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周有领玉牙璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12181635681.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 9 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周有领玉牙璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000537"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Collared Bulged Bi Disk",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 9 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "849efac03fd7fa516b445bb796bb1ee6d3aa0a7f6c45f59ac3c5aae45ddedfc4",
+      "width": 1220,
+      "height": 800,
+      "effective": 814,
+      "bounds": [
+        192,
+        4,
+        1006,
+        776
+      ],
+      "resource": "1220 × 800 px · 有效长边 814 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0101
+    },
+    "audit": {
+      "oldSize": "宽 28.4 厘米 · 高 2.3 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000537",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j18": {
+    "id": "j18",
+    "displayName": "十节玉琮",
+    "name": "新石器时代良渚文化十节青玉琮",
+    "englishName": "暂未核实",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "新石器时代（良渚文化）",
+    "material": "透闪石玉",
+    "dimensions": "上端长 6.94，下端长 6.3，上孔径 5.55，下孔径 5.14，高 22.2（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉琮",
+    "form": "青色玉料，方柱上大下小，圆孔上下贯通。器外横向分成十节，转角处可见连续的人面。局部白化沿玉料裂隙展开。",
+    "pattern": "人面以横棱表示冠部，以大小圆圈表现眼与瞳。上端另刻一人形符号，人物戴冠、平举双手，双脚分开。",
+    "craft": "从两端对钻中孔，管钻琢眼，细线阴刻，内外壁打磨抛光。",
+    "interpretation": "成都金沙出土的这件玉琮，馆方将其定为新石器时代良渚文化器物。十节人面纹与贯通的圆孔，为比较长江下游和成都平原所见玉琮提供了实物材料。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j18.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "新石器时代良渚文化十节青玉琮 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12165833695.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 19 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 新石器时代良渚文化十节青玉琮",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000279"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / 第 19 项",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 19 项"
+      }
+    ],
+    "verification": "英文名暂未核实",
+    "notes": "馆方按制作年代归入新石器时代良渚文化。英文图录题名含异常字符，译名暂未核实。",
+    "photo": {
+      "sha": "d3ef72d0b7171167ecfd93444e8aceb9a20a0f087436fc1d45d7301a06bddcea",
+      "width": 1220,
+      "height": 800,
+      "effective": 665,
+      "bounds": [
+        447,
+        86,
+        702,
+        751
+      ],
+      "resource": "1220 × 800 px · 有效长边 665 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.1396
+    },
+    "audit": {
+      "oldSize": "高 22.2 厘米 · 宽 6.94 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000279",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j9": {
+    "id": "j9",
+    "displayName": "玉人头像",
+    "name": "商周玉神人面像",
+    "englishName": "Jade Figure",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "含水磷酸盐、碳酸盐的多金属混合矿物料",
+    "dimensions": "长 3.20，宽 2.06，厚 0.27（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "人面像",
+    "form": "墨绿色矿物料，器表粘附铜锈。人面作侧视，两面造型对称，颈部以下残缺。额部与冠饰相连。",
+    "pattern": "长眉、大眼、钩鼻依次沿侧面展开。口部宽大，口中可辨三齿，耳部向后上方伸出。",
+    "craft": "资料暂缺",
+    "interpretation": "中文图录题名为“玉神人面像”，材质栏却有更细的矿物描述。把器物的传统命名与材料记录分开，可以避免把全部玉类藏品视为同一种玉料。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j9.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉神人面像 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12182721526.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 10 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉神人面像",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000501"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Figure",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 10 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "馆方将此件列入玉器，矿物组成据中文图录单列。",
+    "photo": {
+      "sha": "7a1bda72a9182c9f81c46b20f12cb140f477e2edad19d9c73bc3192cb0ad5a21",
+      "width": 1220,
+      "height": 800,
+      "effective": 864,
+      "bounds": [
+        192,
+        125,
+        1056,
+        647
+      ],
+      "resource": "1220 × 800 px · 有效长边 864 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.3677
+    },
+    "audit": {
+      "oldSize": "长 3.2 厘米 · 宽 2.06 厘米 · 厚 0.27 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000501",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j16": {
+    "id": "j16",
+    "displayName": "人形纹玉璋",
+    "name": "商周肩扛象牙人形纹玉璋",
+    "englishName": "Zhang Blade with Ivory Carrying Figures",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 24.5，宽 6.0，厚 1.2（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璋",
+    "form": "灰白色玉料略泛红，器身扁平，外轮廓近似平行四边形。两面都有成组刻纹，图版把正反两面上下排列。",
+    "pattern": "人物戴高冠、穿长袍，双膝着地，左手扶着肩上前尖后宽的长物。每组人物旁另有两道折曲纹和四道直线纹。",
+    "craft": "在器身两面以线刻组织人物和几何纹。",
+    "interpretation": "中文图录以“肩扛象牙”定名，正文依据长物的形状作此辨认。人像的姿态与所扛物的轮廓可以直接观察，象牙则是馆方对图像的解释。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j16.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周肩扛象牙人形纹玉璋 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1217292636.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 17 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周肩扛象牙人形纹玉璋",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000275"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Zhang Blade with Ivory Carrying Figures",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 17 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "7a8e8dce8d039ad17f4510be9728b1d7c2aca93556c4df37648dfa041e1d44a6",
+      "width": 1220,
+      "height": 800,
+      "effective": 919,
+      "bounds": [
+        135,
+        94,
+        1054,
+        682
+      ],
+      "resource": "1220 × 800 px · 有效长边 919 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.2842
+    },
+    "audit": {
+      "oldSize": "长 24.5 厘米 · 宽 6 厘米 · 厚 1.2 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000275",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j26": {
+    "id": "j26",
+    "displayName": "贝形玉佩",
+    "name": "商周玉贝",
+    "englishName": "Seashell-Shape Pendant",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 3.23，宽 2.7，厚 0.63（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉贝",
+    "form": "白中泛青的玉料被琢成海贝形。正面隆起，背面较平，外缘圆转，沟槽顶端留有一个可供穿系的小孔。",
+    "pattern": "中央纵沟两侧排列十四道浅凹槽，器身两侧中段各有四个浅齿状突起。",
+    "craft": "圆雕成形，精琢沟槽，通体磨光。",
+    "interpretation": "海贝的背腹差异和壳口细节被转写到玉料上。小孔提供了穿系条件，馆方中文图录按仿生造型将它定名为“玉贝”。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j26.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉贝 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218438113.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 27 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉贝",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000280"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Seashell-Shape Pendant",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 27 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "b38147ffd4851d43ad72c01c53591f2b54ebb0e1957408ccba7b38aa5b5d1439",
+      "width": 1220,
+      "height": 800,
+      "effective": 625,
+      "bounds": [
+        348,
+        99,
+        877,
+        724
+      ],
+      "resource": "1220 × 800 px · 有效长边 625 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.2346
+    },
+    "audit": {
+      "oldSize": "长 3.23 厘米 · 宽 2.7 厘米 · 厚 0.63 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000280",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j6": {
+    "id": "j6",
+    "displayName": "四节玉琮",
+    "name": "商周四节玉琮",
+    "englishName": "Four-Node Cong",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 10.6，孔径 6.8，高 16.6（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉琮",
+    "form": "器身呈方柱形，中央圆孔贯通。四面外壁各开一道纵槽，转角处留下凸面，再由横槽将凸面分为四节。",
+    "pattern": "每节的凸面上刻九条平行直线，三条一组。横线沿着转角排列，在四个方向重复出现。",
+    "craft": "中孔从两端对钻，孔壁与器表均磨光。",
+    "interpretation": "纵槽决定每一面的左右分区，横槽决定节数，细线又在每节之内分组。三种不同尺度的线共同组织了整件玉琮。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j6.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周四节玉琮 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12165811433.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 7 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周四节玉琮",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000542"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Four-Node Cong",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 7 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "3f316622d1c46e5c9fe157f2f0e04c8e472e94e09360dabcb089d990bcffbc25",
+      "width": 1220,
+      "height": 800,
+      "effective": 694,
+      "bounds": [
+        348,
+        82,
+        868,
+        776
+      ],
+      "resource": "1220 × 800 px · 有效长边 694 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0638
+    },
+    "audit": {
+      "oldSize": "高 16.6 厘米 · 长 10.6 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000542",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j13": {
+    "id": "j13",
+    "displayName": "玉环",
+    "name": "商周玉环",
+    "englishName": "Jade Ring",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 3.98，孔径 3.29，高 0.22（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉环",
+    "form": "青色玉料，环体扁平，内壁较直，外壁微弧。直径三点九八厘米，孔径三点二九厘米，中央穿孔占去大部分面积。",
+    "pattern": "窄环两面平整，表面素净，外缘圆润。磨光后的玉面能清楚显出由内壁到外弧的转折。",
+    "craft": "环体通体细磨。",
+    "interpretation": "玉环与玉镯都有较大的中孔。这件玉环高仅零点二二厘米，薄而平的截面是区分两者的一个尺度。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j13.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉环 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1217054828.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 14 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉环",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000472"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Ring",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 14 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "594524bc5bd1744ad43b0ffab0740a0e811944813e3891a5c96a00ccda57ddee",
+      "width": 1220,
+      "height": 800,
+      "effective": 728,
+      "bounds": [
+        222,
+        52,
+        950,
+        753
+      ],
+      "resource": "1220 × 800 px · 有效长边 728 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.1331
+    },
+    "audit": {
+      "oldSize": "宽 3.98 厘米 · 高 0.22 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000472",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j7": {
+    "id": "j7",
+    "displayName": "浮雕虫纹玉牌",
+    "name": "商周阳刻昆虫类动物纹玉牌",
+    "englishName": "Jade Tablet with Bas-relief Pattern of Insect",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 5.54，宽 5.3，厚 0.55（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉牌",
+    "form": "玉牌扁平，外缘近方，四角圆转。灰白色玉料中分布着深浅不一的沁斑，一面有微微隆起的纹饰。",
+    "pattern": "虫形纹经过简化，弯转的线条高出周围地子。天然色斑与凸起纹路相交，二者可以借表面高差区别。",
+    "craft": "用阳线雕出凸起的虫纹。",
+    "interpretation": "馆方以“昆虫类动物纹”概括这组图像。保留这一层次的定名，有助于把可辨认的肢体与抽象化的线条分开观察。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j7.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周阳刻昆虫类动物纹玉牌 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12182924538.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 8 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周阳刻昆虫类动物纹玉牌",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000283"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Tablet with Bas-relief Pattern of Insect",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 8 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "b95a74b8a43bd5831f92a18e7f380fe1c3ae744aff34f3bf2a1b8ca7bc0418c8",
+      "width": 1220,
+      "height": 800,
+      "effective": 786,
+      "bounds": [
+        270,
+        58,
+        1056,
+        740
+      ],
+      "resource": "1220 × 800 px · 有效长边 786 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.1696
+    },
+    "audit": {
+      "oldSize": "长 5.54 厘米 · 宽 5.3 厘米 · 厚 0.55 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000283",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j0": {
+    "id": "j0",
+    "displayName": "六凸饰玉璋",
+    "name": "商周玉璋",
+    "englishName": "Jade Zhang Blade",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 42.35，宽 8.32，厚 0.79（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璋",
+    "form": "墨绿色玉料，器身扁平，直腰平刃。阑部位于器身与柄部相接处，现存部分至阑部为止。",
+    "pattern": "阑部以齿突分段，中央一对凸起近“山”字形。英文图录还记载凸饰间残留朱砂。",
+    "craft": "阑部琢出齿突，器身细磨。",
+    "interpretation": "在这件玉璋上，阑部比平直的刃端更醒目。把不同玉璋并置观察，阑部齿饰的数量、分组和形状是辨别器形的重要细节。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j0.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉璋 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12174028192.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 1 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉璋",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000300"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Zhang Blade",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 1 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "ca0afce066b2ccac11c1fc7ed3add108a6f0bb7b86fdd6722a4fdad86cec6e92",
+      "width": 146,
+      "height": 711,
+      "effective": 711,
+      "bounds": [
+        0,
+        0,
+        146,
+        711
+      ],
+      "resource": "146 × 711 px · 有效长边 711 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 42.35 厘米 · 宽 8.32 厘米 · 厚 0.79 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000300",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j1": {
+    "id": "j1",
+    "displayName": "卧兽纹玉璋",
+    "name": "商周兽首饰玉璋",
+    "englishName": "Jade Zhang Blade",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 43.0，宽 9.15，厚 0.56（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璋",
+    "form": "深绿色玉料，器身长而薄，腰部稍收，刃端斜向内凹。长方形柄接近主阑处有一个圆孔。",
+    "pattern": "主阑饰兽首，附阑有单齿突起，其间的细齿分成两组。展览以侧面所见兽形题作“卧兽纹玉璋”。",
+    "craft": "柄孔从两面钻通，器表经精细打磨。",
+    "interpretation": "兽首占据器身和柄部的交接处，轮廓与齿饰相连。与人面纹玉璋相比，两件器物选择了不同的部位安置主要图像。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j1.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周兽首饰玉璋 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12173732683.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 2 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周兽首饰玉璋",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000276"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Zhang Blade",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 2 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "fcb3376c242d75e6dc2bdf7d100f4cca84b3e4cc58b50e8eb3c46673745760c7",
+      "width": 154,
+      "height": 664,
+      "effective": 664,
+      "bounds": [
+        0,
+        0,
+        154,
+        664
+      ],
+      "resource": "154 × 664 px · 有效长边 664 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 43 厘米 · 宽 9.15 厘米 · 厚 0.56 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000276",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j2": {
+    "id": "j2",
+    "displayName": "柳叶形玉矛",
+    "name": "商周玉矛",
+    "englishName": "Jade Spear",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 24.6，宽 4.65，厚 0.68（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉矛",
+    "form": "浅色玉料，器身细长，前端收成尖锋。两侧边刃斜收，交接处起脊，横断面呈六边形，尾端有小平面。",
+    "pattern": "器身以纵脊和斜面分出明暗。光沿脊线延伸，勾出近似柳叶的外形。",
+    "craft": "通体打磨、抛光，脊线和刃面修整规整。",
+    "interpretation": "玉矛的特征既在柳叶形外轮廓，也在横断面的转折。脊与刃之间的斜面显示了工匠如何在窄长玉料上控制厚度。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j2.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉矛 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12172412500.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 3 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉矛",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000284"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Spear",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 3 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "d81ae9253d3b96326bfab58816731e637bb0edf40fcc3aa8d3b2745322e492f7",
+      "width": 143,
+      "height": 736,
+      "effective": 736,
+      "bounds": [
+        0,
+        0,
+        143,
+        736
+      ],
+      "resource": "143 × 736 px · 有效长边 736 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 24.6 厘米 · 宽 4.65 厘米 · 厚 0.68 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000284",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j3": {
+    "id": "j3",
+    "displayName": "人面纹玉璋",
+    "name": "商周玉璋",
+    "englishName": "Jade Zhang Blade",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 38.6，宽 7.43，厚 0.68（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璋",
+    "form": "器身扁长，刃端高低不等，中央深凹成叉形。阑部有穿孔，接长方形柄，主阑局部残损。",
+    "pattern": "器身两面阴刻成组人面纹。刃端有动物轮廓，附阑另饰兽头，阑间凹弦纹内残留少量朱砂。",
+    "craft": "器表阴刻，刃端透雕，玉面细磨。",
+    "interpretation": "同一件玉璋上的形象有两种做法。人面以凹线刻在平面，动物则借透空处显出外缘，反映出造型与装饰的不同分工。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j3.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉璋 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12173432847.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 4 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉璋",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000299"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Zhang Blade",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 4 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "bf72cead897644f03736a4c17e36bc5c85f2c9adaeb2b3a6b0524750991639a4",
+      "width": 128,
+      "height": 670,
+      "effective": 670,
+      "bounds": [
+        0,
+        0,
+        128,
+        670
+      ],
+      "resource": "128 × 670 px · 有效长边 670 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 38.6 厘米 · 宽 7.43 厘米 · 厚 0.68 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000299",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j4": {
+    "id": "j4",
+    "displayName": "弦纹有领玉璧",
+    "name": "商周有领玉璧（残）",
+    "englishName": "Collared Bi Disks",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 12.76，孔径 6.25，高 3.57，壁厚 0.35，领厚 0.5（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璧",
+    "form": "玉璧现存部分呈环状，器缘已有残缺。孔壁上凸成领，领缘较窄。图录将璧身的壁厚与领厚分别记录。",
+    "pattern": "环面上有七组同心弦纹。每组由多条细密的环线组成，线组之间的间距有疏有密。",
+    "craft": "环纹以细阴线刻成，器表经过打磨。",
+    "interpretation": "七组弦纹都以中心孔为参照。逐圈看线距的变化，可以理解工匠如何在有限的环面上组织密集的线条。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j4.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周有领玉璧（残） · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121816073.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 5 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周有领玉璧（残）",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000831"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Collared Bi Disks",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 5 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "中文图录注明器物残缺，另列壁厚与领厚。原展签的厚度只对应领厚。",
+    "photo": {
+      "sha": "42e6ef706f5109f60af25312f0246ba9475d15f05eafb187c3d6ba3ddbddf861",
+      "width": 521,
+      "height": 614,
+      "effective": 614,
+      "bounds": [
+        0,
+        0,
+        521,
+        614
+      ],
+      "resource": "521 × 614 px · 有效长边 614 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 12.76 厘米 · 高 3.57 厘米 · 厚 0.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000831",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j5": {
+    "id": "j5",
+    "displayName": "扁体玉琮",
+    "name": "商周素面玉琮",
+    "englishName": "Flat Cong",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 6.03，宽 5.8，高 2.6，孔径 4.3，壁厚 0.7（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉琮",
+    "form": "灰白色玉料，器身较扁，方形外壁围住宽大的圆孔。上下孔口略高于器面，圆形的突出部分很低。",
+    "pattern": "四面素净，没有分节的人面纹。方形外轮廓与圆孔相接，是这件扁体琮最鲜明的结构。",
+    "craft": "内孔、外壁均有打磨痕迹。",
+    "interpretation": "同是玉琮，这一件的器高只有二点六厘米。与高长的多节琮并看，器高和孔径的比例会显著改变方与圆的关系。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j5.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周素面玉琮 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12165925349.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 6 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周素面玉琮",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000360"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Flat Cong",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 6 项"
+      }
+    ],
+    "verification": "已排除错配正文",
+    "notes": "馆方英文页题名与图版均为玉琮，正文却描述玉璋。本条器形、纹饰与工艺取自中文图录。",
+    "photo": {
+      "sha": "55a4fe9ce0375279a755cf078249e18dcf964769cc1d4cdfefe253065d9155b5",
+      "width": 969,
+      "height": 546,
+      "effective": 969,
+      "bounds": [
+        0,
+        0,
+        969,
+        546
+      ],
+      "resource": "969 × 546 px · 有效长边 969 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 6.03 厘米 · 宽 5.8 厘米 · 高 2.6 厘米 · 厚 0.7 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000360",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j10": {
+    "id": "j10",
+    "displayName": "大孔玉钺",
+    "name": "商周连弧刃玉钺",
+    "englishName": "Jade Battle-Axe",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 13.45，宽 13.06，厚 0.6（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉钺",
+    "form": "玉料呈深绿色，钺身扁平，器身中部开一大圆孔。两侧有带小齿的凸起，刃缘由数段弧线组成。",
+    "pattern": "器表留有铜锈和多色沁斑。近柄处的大块黑色胶状附着物内，夹有细小的朱砂颗粒。",
+    "craft": "资料暂缺",
+    "interpretation": "馆方将黑色附着物与装柄时使用的黏结材料联系起来。这一解释取自附着物所在的位置，原有木柄的形状未据此复原。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j10.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周连弧刃玉钺 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121757390.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 11 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周连弧刃玉钺",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000277"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Battle-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 11 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "8de545906d92bc5eed62a8fc1ac6a25850463ce075f56fcb7e92034e6cc6e7e7",
+      "width": 710,
+      "height": 727,
+      "effective": 727,
+      "bounds": [
+        0,
+        0,
+        710,
+        727
+      ],
+      "resource": "710 × 727 px · 有效长边 727 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 13.45 厘米 · 宽 13.06 厘米 · 厚 0.6 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000277",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j11": {
+    "id": "j11",
+    "displayName": "椭圆形玉器",
+    "name": "商周椭圆形玉饰",
+    "englishName": "Jade Oval-Shaped Artifact",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 14.8，宽 6.07，厚 1（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉饰",
+    "form": "器身近椭圆形，略扁，两端各伸出一个尖突。正面中部略微隆起，接近外缘时逐渐降低，边缘圆润。",
+    "pattern": "表面素净，灰白色玉料上分布黄褐色、绿色和黑褐色沁斑。图版并列呈现两面的色泽。",
+    "craft": "整体细磨，边缘修整圆滑。",
+    "interpretation": "两端的尖突使椭圆轮廓近似眼形。馆方以外形为这件玉饰命名，装饰题材和佩用方式没有由外形直接确定。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j11.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周椭圆形玉饰 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12182529579.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 12 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周椭圆形玉饰",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000497"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Oval-Shaped Artifact",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 12 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "27d108c1c8985eae4417ee32d699e0a80b177afb71123ba446060ddf477332e8",
+      "width": 827,
+      "height": 725,
+      "effective": 827,
+      "bounds": [
+        0,
+        0,
+        827,
+        725
+      ],
+      "resource": "827 × 725 px · 有效长边 827 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 14.8 厘米 · 宽 6.07 厘米 · 厚 1 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000497",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j12": {
+    "id": "j12",
+    "displayName": "叉形玉璋",
+    "name": "商周玉璋",
+    "englishName": "Jade Zhang Blade",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 30.30，宽 8.78，厚 0.87（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璋",
+    "form": "长条形玉璋，前段宽，后段窄。刃端深凹，两端伸出，形成明显的叉口。两面的凹口中央都有浅槽。",
+    "pattern": "主要变化集中在刃端。叉口两侧起脊，边缘减薄，阑部只有较浅的凹槽。",
+    "craft": "细磨叉口及刃缘，器表磨光。",
+    "interpretation": "金沙遗址博物馆的英文图录记载，金沙与三星堆均出土过叉形刃玉璋。叉口的深浅和两侧的起脊是跨遗址比较器形的具体依据。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j12.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉璋 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12173137983.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 13 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉璋",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000292"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Zhang Blade",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版、同类器与背景",
+        "date": "资料暂缺",
+        "locator": "英文列表第 13 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "52c10da8485b64c8304d583b316d5f522d9422a73dce5bff4780226af8d0e6ce",
+      "width": 179,
+      "height": 581,
+      "effective": 581,
+      "bounds": [
+        0,
+        0,
+        179,
+        581
+      ],
+      "resource": "179 × 581 px · 有效长边 581 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 30.3 厘米 · 宽 8.78 厘米 · 厚 0.87 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000292",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j14": {
+    "id": "j14",
+    "displayName": "双色有领玉璧",
+    "name": "商周有领玉璧",
+    "englishName": "Collared Bi Disks",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 24.25，孔径 6.46，高 1.94，壁厚 0.52（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璧",
+    "form": "器体宽大，中央孔壁起领。图版并列展示同一件玉璧的两面，一面紫蓝，一面浅白，孔径和外缘相互对应。",
+    "pattern": "紫蓝色一面分布黑白沁斑，浅白色一面有褐色条纹和黑色点斑。器表色差随埋藏朝向而异。",
+    "craft": "玉璧通体打磨抛光。",
+    "interpretation": "馆方将两面的色差与埋藏环境联系起来。把两面合读，能够区分埋藏过程留下的色泽变化与有意制作的装饰。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j14.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周有领玉璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12181251197.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 15 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周有领玉璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000288"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Collared Bi Disks",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 15 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "0e5baab53de15cd7d760da7251934bf468762680253394885e46194872a72b0e",
+      "width": 920,
+      "height": 445,
+      "effective": 920,
+      "bounds": [
+        0,
+        0,
+        920,
+        445
+      ],
+      "resource": "920 × 445 px · 有效长边 920 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 24.25 厘米 · 高 1.94 厘米 · 厚 0.52 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000288",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j15": {
+    "id": "j15",
+    "displayName": "玉镯",
+    "name": "商周玉镯",
+    "englishName": "Jade Bracelet",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 7.41，孔径 6.38，高 0.82（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉镯",
+    "form": "镯身呈圆环形，内壁平直，外壁微弧，底部较平。环体窄而有一定高度，局部夹杂褐色沁斑。",
+    "pattern": "器表素净。磨光的外壁在弧面处形成连续的亮带，内壁与口沿的交界较清晰。",
+    "craft": "环面和边缘细磨。",
+    "interpretation": "玉镯的孔径接近器身直径，留给玉料的环带很窄。比较这件玉镯与同展玉环的截面，前者厚实，后者扁薄，两者的区别在侧面看得尤其清楚。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j15.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉镯 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1217137177.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 16 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉镯",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000617"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Bracelet",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 16 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "bc0b130f6a284fef4e9faf51075f3d1b59a6db1204729594f3f8400e5f2f1567",
+      "width": 727,
+      "height": 718,
+      "effective": 727,
+      "bounds": [
+        0,
+        0,
+        727,
+        718
+      ],
+      "resource": "727 × 718 px · 有效长边 727 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "高 0.82 厘米 · 宽 7.41 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000617",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j17": {
+    "id": "j17",
+    "displayName": "兽面纹玉钺",
+    "name": "商周兽面纹玉钺",
+    "englishName": "Battle-Axe with Animal-Face Pattern",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 22.5，宽 11.48，厚 1.72（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉钺",
+    "form": "器身灰白，近梯形，上端略尖。两面纹饰相互对应，兽面集中在顶部，两条平行线将这一区域与下方分开。",
+    "pattern": "连体兽面纹有突起的轮廓，周围可辨成对的细线。下方排列卷云纹，弯曲的纹线与直弦纹交错。",
+    "craft": "减地、阴刻与浅浮雕并用，器表经打磨。",
+    "interpretation": "馆方将钺上的兽面与商周时期中原青铜容器的装饰相比较。这一对读关注同一类图像在玉石与青铜两种材料上的不同呈现。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j17.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周兽面纹玉钺 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/13103146763.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 18 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周兽面纹玉钺",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000278"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Battle-Axe with Animal-Face Pattern",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 18 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "2b588620f1b17573f2c149f419f74e01f20b3645adad12fa21329811d771a66c",
+      "width": 411,
+      "height": 783,
+      "effective": 783,
+      "bounds": [
+        0,
+        0,
+        411,
+        783
+      ],
+      "resource": "411 × 783 px · 有效长边 783 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 22.5 厘米 · 宽 11.48 厘米 · 厚 1.72 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000278",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j19": {
+    "id": "j19",
+    "displayName": "玉斧",
+    "name": "商周玉斧",
+    "englishName": "Jade Ax",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 8.73，宽 3.51，厚 1.74（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉斧",
+    "form": "白色玉料，器身长而扁，顶部收尖，腰部微弧。两侧近边缘处起脊，正反面向弧刃收束。",
+    "pattern": "两面素净，夹有黄褐色沁斑。侧视刃部，两面相交形成窄锐的夹角。",
+    "craft": "器身及刃面经细磨，侧脊局部磨平。",
+    "interpretation": "比起正面轮廓，侧面更能显示玉斧如何从有厚度的器身过渡到薄刃。刃角与腰部的弧度为比较斧、锛等器形提供了尺度。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j19.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉斧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218240144.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 20 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉斧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000451"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Ax",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 20 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "6f7f5f38ff243561e5d06ee965aff6f93859f4c633f8aaddcd098729706c1f77",
+      "width": 239,
+      "height": 597,
+      "effective": 597,
+      "bounds": [
+        0,
+        0,
+        239,
+        597
+      ],
+      "resource": "239 × 597 px · 有效长边 597 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 8.73 厘米 · 宽 3.51 厘米 · 厚 1.74 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000451",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j20": {
+    "id": "j20",
+    "displayName": "凿形玉器",
+    "name": "商周凹刃玉凿",
+    "englishName": "Chisel-Shape Object",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 25.56，宽 6.48，厚 1.79（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉凿",
+    "form": "器身为长梯形，平顶，一面较平，另一面外弧。临近刃端处向内凹入，两侧形成弧形脊线，刃口偏向一侧。",
+    "pattern": "器表分布多色的条状、丝状沁斑。靠近刃部还可见有方向的加工痕，两者形成的线条不同。",
+    "craft": "通体磨光，器身保留自上而下的打磨痕。",
+    "interpretation": "馆方以“凹刃”指明这件玉凿的区别性特征。沿刃面观察两条脊线，可辨认出偏锋与凹面的连接方式。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j20.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周凹刃玉凿 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12182058317.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 21 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周凹刃玉凿",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000286"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Chisel-Shape Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 21 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "c5313fe4c53bedb73640235cd398b81330dee2c20ffd7c34f0c7b7eb395ec861",
+      "width": 183,
+      "height": 661,
+      "effective": 661,
+      "bounds": [
+        0,
+        0,
+        183,
+        661
+      ],
+      "resource": "183 × 661 px · 有效长边 661 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 25.56 厘米 · 宽 6.48 厘米 · 厚 1.79 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000286",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j21": {
+    "id": "j21",
+    "displayName": "青白玉戈",
+    "name": "商周连弧刃玉戈",
+    "englishName": "Jade Dagger-Axe",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 16.16，宽 4.84，厚 0.55（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉戈",
+    "form": "白中泛青的玉戈分为援与柄。援即向前伸出的刃身，呈三角形，向锋端渐薄。柄部近长方形，带一圆孔。",
+    "pattern": "边刃由相接的弧线组成。穿孔一端大、一端小，形如喇叭口，正反两面的沁色也有差异。",
+    "craft": "单面钻孔，器身抛光。",
+    "interpretation": "玉戈上的孔壁保存了从一侧钻入所形成的口径变化。与四节玉琮两面对钻的孔相比，两类器物保留了不同的穿孔方式。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j21.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周连弧刃玉戈 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1217475751.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 22 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周连弧刃玉戈",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000390"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Dagger-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 22 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "a6284a70830df8c08800d260118213b0a13d342c9010ca3c16f78d17b12ffc1a",
+      "width": 228,
+      "height": 757,
+      "effective": 757,
+      "bounds": [
+        0,
+        0,
+        228,
+        757
+      ],
+      "resource": "228 × 757 px · 有效长边 757 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 16.16 厘米 · 宽 4.84 厘米 · 厚 0.55 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000390",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j22": {
+    "id": "j22",
+    "displayName": "玉锛",
+    "name": "商周玉锛",
+    "englishName": "Jade Adz",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 12.9，宽 3.8，厚 0.5（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉锛",
+    "form": "器身白色，狭长，近梯形。顶部平直，器身较薄，下端有一小孔，刃面偏向一侧，刃缘呈弧线。",
+    "pattern": "器表分布黄、褐及黑色沁斑。小圆孔与下方弧刃的位置关系在平直的器面上十分清楚。",
+    "craft": "顶部和侧边磨整，下端小孔由单面钻成。",
+    "interpretation": "与玉斧两面相交的刃口相比，玉锛在一面磨出斜刃。观察加工面的数量，可以更准确地区分外轮廓相近的器物。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j22.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉锛 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12181856348.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 23 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉锛",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000670"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Adz",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 23 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "4d410b027d2aad0cd1a0390875e53f73b20cc27ae0103e44989fdc51263a9394",
+      "width": 532,
+      "height": 759,
+      "effective": 759,
+      "bounds": [
+        0,
+        0,
+        532,
+        759
+      ],
+      "resource": "532 × 759 px · 有效长边 759 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 12.9 厘米 · 宽 3.8 厘米 · 厚 0.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000670",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j23": {
+    "id": "j23",
+    "displayName": "沁色有领玉璧",
+    "name": "商周玉璧",
+    "englishName": "Collared Bi Disks",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 10.7，孔径 5.9，厚 0.6（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璧",
+    "form": "环体扁平，孔径较大，外缘与内孔之间的环面较窄。靠近孔口处略微抬起，形成一圈低矮的领。",
+    "pattern": "环面上有黑白相间的沁斑，局部出现风化痕迹。孔缘的一圈突起与器面的色斑分属不同层次。",
+    "craft": "器形修整规整，表面细磨。",
+    "interpretation": "这件玉璧的孔缘只微微隆起，领部与环面几乎齐平。对照高领玉璧，起伏的高低改变了光落在孔缘时勾出的轮廓。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j23.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218148151.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 24 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000539"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Collared Bi Disks",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 24 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "45cb481499ea30c6f6e2828ef6bed21d91ba9e4e0a3d3be5d946da84cf3a5f5a",
+      "width": 604,
+      "height": 605,
+      "effective": 605,
+      "bounds": [
+        0,
+        0,
+        604,
+        605
+      ],
+      "resource": "604 × 605 px · 有效长边 605 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 10.7 厘米 · 厚 0.6 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000539",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j24": {
+    "id": "j24",
+    "displayName": "单节玉琮",
+    "name": "商周玉琮",
+    "englishName": "Single-Node Cong",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 6.9，宽 7，高 8.23，孔径 4.54，壁厚 1.3（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉琮",
+    "form": "器体矮小，中央圆孔上下贯通，孔壁较厚。上下口略高出器面，外壁平直，侧面可见不同深浅的沁斑。",
+    "pattern": "外壁素净，没有横向分节的槽纹。展签沿用英文图录的单节称呼，中文图录以“玉琮”定名。",
+    "craft": "中孔由单面钻成，两端孔口略有大小之别。器身细磨。",
+    "interpretation": "这件玉琮没有连续分节，四节玉琮则在每一面开槽。两件器物都以贯通的内孔为中心，外壁处理各有区别。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j24.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉琮 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12165912697.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 25 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉琮",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000667"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Single-Node Cong",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 25 项"
+      }
+    ],
+    "verification": "已排除有异描述",
+    "notes": "中文图录对内外轮廓的表述与图版有出入。仅描述可见外壁、贯孔与转角。",
+    "photo": {
+      "sha": "426b5e491548085bd4a396d4c9bb171d3db6c54e079e5d2a8e2042b31d9557ca",
+      "width": 562,
+      "height": 598,
+      "effective": 598,
+      "bounds": [
+        0,
+        0,
+        562,
+        598
+      ],
+      "resource": "562 × 598 px · 有效长边 598 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 6.9 厘米 · 宽 7 厘米 · 高 8.23 厘米 · 厚 1.3 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000667",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j25": {
+    "id": "j25",
+    "displayName": "齿饰玉钺",
+    "name": "商周“风”字形玉钺",
+    "englishName": "Jade Battle-Axe",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 15.73，宽 9.88，高 0.55（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉钺",
+    "form": "器身扁平，近梯形，中段略收，向刃端展开。上部正中有一圆孔，靠近顶端的侧边另有一个较小的孔。",
+    "pattern": "器身两侧上部各有成组的阶梯状凸齿，齿列左右相对。齿饰以下的边线逐渐向外展开。",
+    "craft": "侧边小孔由单面钻成，器表磨光。",
+    "interpretation": "中文图录以“风”字概括轮廓，展览以齿饰命名。对照两种名称，可以同时留意整件器物的宽窄变化和边缘细节。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j25.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周“风”字形玉钺 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12175445437.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 26 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周“风”字形玉钺",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000540"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Battle-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 26 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "b1e474c4a41c8c408217d10719252cd57bdf03fb8efdf599680d572040bab398",
+      "width": 437,
+      "height": 683,
+      "effective": 683,
+      "bounds": [
+        0,
+        0,
+        437,
+        683
+      ],
+      "resource": "437 × 683 px · 有效长边 683 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 15.73 厘米 · 宽 9.88 厘米 · 高 0.55 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000540",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j27": {
+    "id": "j27",
+    "displayName": "四组齿饰玉璧",
+    "name": "商周玉牙璧",
+    "englishName": "Toothed Bi Disk",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "直径 3.8，孔径 0.2，厚 0.2（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉璧",
+    "form": "墨绿色玉料，形体小而扁平。器身直径三点八厘米，中心孔径仅零点二厘米，环面相对宽阔。",
+    "pattern": "外缘分出四组牙饰，每组有三个短齿。四组凸起依次向同一方向偏转，沿环缘共可数出十二齿。",
+    "craft": "边缘琢齿，器表经细磨。",
+    "interpretation": "玉璧上的十二齿分成四组，太阳神鸟金饰把十二芒与四鸟安排在内外两圈。这里比较的是分组与布局，数字相合本身不能证明两件器物用途相同。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j27.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉牙璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218313676.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 28 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉牙璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000538"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Toothed Bi Disk",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 28 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "a2301a663dd01972303bc1fbb6284cd47909fb0c9b020d7a78beae4fcda4cc37",
+      "width": 645,
+      "height": 626,
+      "effective": 645,
+      "bounds": [
+        0,
+        0,
+        645,
+        626
+      ],
+      "resource": "645 × 626 px · 有效长边 645 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 3.8 厘米 · 厚 0.2 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000538",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j28": {
+    "id": "j28",
+    "displayName": "齿饰玉圭",
+    "name": "商周玉圭",
+    "englishName": "Jade Gui Tablet",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 15.86，宽 4.09，厚 0.5（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉圭",
+    "form": "墨绿色玉料，器身细长，长方形，平顶、直腰、平刃。接近阑部时，两侧轮廓出现一列短齿。",
+    "pattern": "阑部有五组齿饰。最上和最下各刻四道平行纹，中间三组各刻三道。每道纹又由两条细线组成。",
+    "craft": "在齿面刻出成对的直线，器身经打磨。",
+    "interpretation": "同一件器物既有凸出的齿饰，又有凹入的细线。齿组与刻线的数量并不均一，首尾两组共同界定了纹饰区的边界。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j28.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周玉圭 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218037135.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 29 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周玉圭",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000274"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Gui Tablet",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 29 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "579d311c12151918be65954d90815355610fdcf227927507952b3650187b1086",
+      "width": 476,
+      "height": 680,
+      "effective": 680,
+      "bounds": [
+        0,
+        0,
+        476,
+        680
+      ],
+      "resource": "476 × 680 px · 有效长边 680 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 15.86 厘米 · 宽 4.09 厘米 · 厚 0.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000274",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j29": {
+    "id": "j29",
+    "displayName": "菱格纹玉戈",
+    "name": "商周长援直内玉戈",
+    "englishName": "Jade Dagger-Axe",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 36.6，宽 7.39，厚 0.78（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉戈",
+    "form": "器身细长，牙白色，尖锋呈三角形，中央起脊。连接长援的柄部近长方形，中部有一处圆孔，边缘经斜磨。",
+    "pattern": "两面的援根均有长方形纹框。框内以斜线交叉成菱格，向前延伸的大片刃身则保持简净。",
+    "craft": "单向穿孔，斜磨刃缘，在纹框内刻划菱格。",
+    "interpretation": "中文题名中的“援”指刃身，“内”指装柄的一端。结合两部分的位置，能够准确说明菱格纹集中在何处。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j29.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周长援直内玉戈 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12175135352.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 30 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周长援直内玉戈",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000271"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Dagger-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 30 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "844d1f98c32e7b2a257b37c10cf70b95953c80eaff3bf9c3befdfd3a520a0622",
+      "width": 151,
+      "height": 724,
+      "effective": 724,
+      "bounds": [
+        0,
+        0,
+        151,
+        724
+      ],
+      "resource": "151 × 724 px · 有效长边 724 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 36.6 厘米 · 宽 7.39 厘米 · 厚 0.78 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000271",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "j30": {
+    "id": "j30",
+    "displayName": "鱼口形玉戈",
+    "name": "商周“V”锋长援直内玉戈",
+    "englishName": "Jade Dagger-Axe",
+    "group": "玉器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "透闪石玉",
+    "dimensions": "长 27.60，宽 5.65，厚 0.77（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "玉戈",
+    "form": "长援较宽，器身中部厚、边刃薄。两侧向前端收窄，在锋尖处分出极小的叉口，后接带圆孔的长方形柄。",
+    "pattern": "主阑两侧饰兽首形齿突，附阑另有两齿，其间排列阶梯状小齿。尖端的分叉与柄端的齿列相距较远。",
+    "craft": "阑部圆孔由单面钻成，器身打磨光洁。",
+    "interpretation": "馆方题名用字母 V 描述小叉口，展览以“鱼口形”帮助辨识。这一称呼指锋端形状，与金带上刻出的鱼纹含义不同。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-j30.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周“V”锋长援直内玉戈 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1217510936.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 31 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 玉器 / 商周“V”锋长援直内玉戈",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/198",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000386"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Jade / Jade Dagger-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/337",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 31 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "9087799e834b172993a8a24087471e5f99a9bd90c6893970881540042a77d0de",
+      "width": 150,
+      "height": 749,
+      "effective": 749,
+      "bounds": [
+        0,
+        0,
+        150,
+        749
+      ],
+      "resource": "150 × 749 px · 有效长边 749 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 27.6 厘米 · 宽 5.65 厘米 · 厚 0.77 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000386",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/jadebg"
+    }
+  },
+  "b15": {
+    "id": "b15",
+    "displayName": "铜鸟",
+    "name": "商周铜鸟",
+    "englishName": "Bronze Bird",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 6.1，宽 6，厚 1.5（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "鸟形器",
+    "form": "铜鸟昂首，喙向上翘，圆眼突出。双翼向背部收拢，尾羽向下折转。腹部与前肢之间留有曲折的空隙。",
+    "pattern": "头、颈和鸟身可辨翅羽纹与点状鳞片纹，腹部另饰卷云纹。纹饰顺着不同部位的曲面展开。",
+    "craft": "器表通体打磨。",
+    "interpretation": "与太阳神鸟金饰中伸颈展翼的鸟相比，铜鸟以收拢的翅膀和下垂的尾羽表现停栖的姿态。两种媒材保留了不同的鸟体细节。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b15.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜鸟 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12191933965.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 16 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜鸟",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000086"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Bird",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 16 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "b6ca6e8a7410635c53089f690866e44daa249417646b5c86c61b1ec11f489a56",
+      "width": 1220,
+      "height": 800,
+      "effective": 415,
+      "bounds": [
+        409,
+        209,
+        824,
+        592
+      ],
+      "resource": "1220 × 800 px · 有效长边 415 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 2.0833
+    },
+    "audit": {
+      "oldSize": "长 6.1 厘米 · 宽 6 厘米 · 厚 1.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000086",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b1": {
+    "id": "b1",
+    "displayName": "铜立人像",
+    "name": "商周铜立人",
+    "englishName": "The Bronze Standing Figure",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 6.2，宽 5.76，高 19.2（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "立人像",
+    "form": "人物直立于插座之上，双手在胸前环握，拳心中空。面部瘦削，眉弓突出，耳垂有孔，脑后垂下三股发辫。",
+    "pattern": "头冠有十三道弧形齿饰。中长衣在腰部束带，手腕套有箍形饰物，腰带旁还有斜置的长形物。",
+    "craft": "资料暂缺",
+    "interpretation": "金沙铜立人与三星堆青铜大立人像都有环握的手势。两者身量相差悬殊，冠饰、衣着和手臂位置为比较古蜀人物造型提供了依据。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b1.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜立人 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218573264.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 2 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜立人",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000067"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / The Bronze Standing Figure",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 2 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "9157c07dd1f65687fe57baf07e5852b9674b739f332bbf560679acc1cc60a7ab",
+      "width": 1220,
+      "height": 800,
+      "effective": 656,
+      "bounds": [
+        491,
+        75,
+        705,
+        731
+      ],
+      "resource": "1220 × 800 px · 有效长边 656 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.2085
+    },
+    "audit": {
+      "oldSize": "高 19.2 厘米 · 长 6.2 厘米 · 宽 5.76 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000067",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b9": {
+    "id": "b9",
+    "displayName": "铜虎",
+    "name": "商周铜虎",
+    "englishName": "Bronze Tiger",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 20.5，宽 8.7，厚 0.7（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "虎形器",
+    "form": "铜虎作行走状，昂首张口，露齿竖耳，长尾向上勾起。一面有起伏的兽体，另一面中部有两枚小环钮。",
+    "pattern": "眼、口与四肢的轮廓由凸面和凹槽分出，虎身上的明暗随表面高差变化。",
+    "craft": "虎身局部作高浮雕。",
+    "interpretation": "两枚环钮是馆方讨论悬挂或安装方式的依据。与四面可看的石虎相比，这件铜虎具有明确的正面和背面。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b9.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜虎 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1219130878.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 10 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜虎",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000088"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Tiger",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 10 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "f2916c150b08dd6edecc9b4f499eda1ea847a74f6db8e25fdb7f4e1e96f2c979",
+      "width": 1220,
+      "height": 800,
+      "effective": 664,
+      "bounds": [
+        279,
+        261,
+        943,
+        540
+      ],
+      "resource": "1220 × 800 px · 有效长边 664 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.8318
+    },
+    "audit": {
+      "oldSize": "长 20.5 厘米 · 宽 8.7 厘米 · 厚 0.7 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000088",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b14": {
+    "id": "b14",
+    "displayName": "铜人头像",
+    "name": "商周铜人头",
+    "englishName": "Bronze Human Head",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "铜质",
+    "dimensions": "长 2.6，宽 3，高 4.4（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "人头像",
+    "form": "铜头像体量小，头顶圆转，中央有一道长条形空洞，两侧另有近圆形孔。颈部细长，中空。",
+    "pattern": "长眉下是一双橄榄形眼睛。直鼻、紧闭的阔口与带孔的耳垂集中在不足五厘米高的头像上。",
+    "craft": "资料暂缺",
+    "interpretation": "馆方将这件小型头像与三星堆青铜人头像作造型比较。眉眼比例、颈部形态与头顶开孔提供了可逐一核对的特征。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b14.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜人头 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12191919848.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 15 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜人头",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000102"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Human Head",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 15 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "图录注明“铜质”。青铜器为展览分组，合金成分暂未核实。",
+    "photo": {
+      "sha": "26b1375a40deba76e4df8005b038da04470c95c75e64f7f559c42b9730573f02",
+      "width": 1220,
+      "height": 800,
+      "effective": 537,
+      "bounds": [
+        447,
+        131,
+        767,
+        668
+      ],
+      "resource": "1220 × 800 px · 有效长边 537 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.487
+    },
+    "audit": {
+      "oldSize": "高 4.4 厘米 · 长 2.6 厘米 · 宽 3 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000102",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b11": {
+    "id": "b11",
+    "displayName": "铜眼形器",
+    "name": "商周铜眼形器",
+    "englishName": "Eye Shape Bronze Objects",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 25.3，宽 9.1，高 5，厚 0.16（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "眼形器",
+    "form": "薄片中段稍宽，两端渐细。一端弯成钩状，另一端向上挑起，正面平展，背面较为粗糙。",
+    "pattern": "瞳孔、眼角和眼睛的周缘以墨线勾出。由近处的眼部线条向外看，整片铜器又带有鸟形轮廓。",
+    "craft": "正面墨绘。",
+    "interpretation": "金沙图录另收有以穿孔表现眼部的器物。这一件依靠留在铜面上的墨线显出瞳孔，说明眼形题材可以通过不同方式呈现。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b11.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜眼形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12191620317.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 12 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜眼形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000090"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Eye Shape Bronze Objects",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 12 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "5358d7a198b93ff6c622c9020caac059b5a5bc5f1014d34eb6db396ff7a312ba",
+      "width": 1220,
+      "height": 800,
+      "effective": 578,
+      "bounds": [
+        305,
+        307,
+        883,
+        494
+      ],
+      "resource": "1220 × 800 px · 有效长边 578 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 2.0
+    },
+    "audit": {
+      "oldSize": "长 25.3 厘米 · 宽 9.1 厘米 · 高 5 厘米 · 厚 0.16 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000090",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b16": {
+    "id": "b16",
+    "displayName": "铜龙首形器",
+    "name": "商周铜龙首",
+    "englishName": "Bronze Dragon head shape object",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 9.73，宽 6.43，厚 0.2（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "龙首形饰",
+    "form": "器身扁薄，作龙首侧影。圆眼突出，口部张开，牙齿前伸，后方的齿端分叉上卷，须部向后翻转。",
+    "pattern": "鼻孔以双道凹线勾画，头后可见向内钩卷的角形纹与双线云纹。眼部透空，鼻孔则只刻出轮廓。",
+    "craft": "阴线刻纹与局部镂空。",
+    "interpretation": "同一龙首上，眼睛和鼻孔都是圆形，一处透空，一处刻线。不同深度的处理使侧面的五官在薄铜片上仍能清楚分辨。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b16.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜龙首 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12192017265.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 17 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜龙首",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000087"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Dragon head shape object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 17 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "08a57c63d74c78a90b35eef4d44de63e07a726a0cc6ee31dd669c5338a0e41d9",
+      "width": 1220,
+      "height": 800,
+      "effective": 531,
+      "bounds": [
+        356,
+        220,
+        887,
+        573
+      ],
+      "resource": "1220 × 800 px · 有效长边 531 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 2.2022
+    },
+    "audit": {
+      "oldSize": "长 9.73 厘米 · 宽 6.43 厘米 · 厚 0.2 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000087",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b12": {
+    "id": "b12",
+    "displayName": "铜牛首",
+    "name": "商周铜牛首",
+    "englishName": "Bronze Bull’s Head",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 2.35，宽 3.5，高 4.48（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "牛首形饰",
+    "form": "牛首平抬，吻部突出，双耳张开。两角高举，弧形角尖相对。颈部短而中空，颈口向下。",
+    "pattern": "额部饰菱纹和点纹，角上可辨螺旋纹。眼周的线条沿着头部曲面转折，形成清晰的眼眶。",
+    "craft": "以阴刻线表现眼部和面纹。",
+    "interpretation": "馆方指出，商代至西周时期，大型青铜容器肩部常见牛首形装饰。中空短颈是观察这件牛首如何与器身相接的关键。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b12.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜牛首 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12191711563.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 13 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜牛首",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000083"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Bull’s Head",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 13 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "0de168e8653c56efef1df48a121a6d4db91199b6a47f6bd3cec01c14f51dd09e",
+      "width": 1220,
+      "height": 800,
+      "effective": 514,
+      "bounds": [
+        407,
+        151,
+        810,
+        665
+      ],
+      "resource": "1220 × 800 px · 有效长边 514 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.5094
+    },
+    "audit": {
+      "oldSize": "高 4.48 厘米 · 长 2.35 厘米 · 宽 3.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000083",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b2": {
+    "id": "b2",
+    "displayName": "铜铃",
+    "name": "商周铜铃",
+    "englishName": "Bronze Bell",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 3.56，宽 1.5，高 4.43（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "铜铃",
+    "form": "铃体平顶，侧壁微斜，口沿平齐。横剖面近椭圆形，顶部有桥形钮，左右两侧各伸出一片长方形的翼。",
+    "pattern": "从正面看，两翼分列铃腔两侧。顶部的钮与下方敞开的铃口构成上下相对的结构。",
+    "craft": "资料暂缺",
+    "interpretation": "桥形钮为悬挂留下空间，铃体内有可供共鸣的空腔。结合这两处结构，可理解器物为何在中英文图录中均归为铃。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b2.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜铃 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12185839661.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 3 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜铃",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000079"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Bell",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 3 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "8b734fa3812fd2dc8aacd6bec2f8244bbdfab1a7aa6db2769e74d1871f8e11cf",
+      "width": 1220,
+      "height": 800,
+      "effective": 506,
+      "bounds": [
+        405,
+        140,
+        812,
+        646
+      ],
+      "resource": "1220 × 800 px · 有效长边 506 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.5385
+    },
+    "audit": {
+      "oldSize": "高 4.43 厘米 · 长 3.56 厘米 · 宽 1.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000079",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b0": {
+    "id": "b0",
+    "displayName": "人面形铜器",
+    "name": "商周铜人面形器",
+    "englishName": "Bronze Human Face Object",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 15.2，宽 15.1，厚 0.2（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "人面形器",
+    "form": "薄铜片上宽下窄，上缘中央向内收，宽额下接圆脸和圆下巴。正面以少量曲线区分额、眼和口。",
+    "pattern": "圆眼与阔口以墨线勾勒，面部另施朱砂。卷曲的轮廓线和残存的色彩共同构成人面。",
+    "craft": "铜片表面墨绘并施朱。",
+    "interpretation": "金面具以镂孔表现眼睛，这件铜人面形器却借助深色线条与朱砂。两件器物展示了不同金属表面上刻画面容的方式。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b0.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜人面形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12185533767.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 1 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜人面形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000105"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Human Face Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 1 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "2f342994c72a1792ce881cabca2d444d923a48e5eb54c13f20d953ba21a87081",
+      "width": 441,
+      "height": 452,
+      "effective": 452,
+      "bounds": [
+        0,
+        0,
+        441,
+        452
+      ],
+      "resource": "441 × 452 px · 有效长边 452 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 15.2 厘米 · 宽 15.1 厘米 · 厚 0.2 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000105",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b3": {
+    "id": "b3",
+    "displayName": "铜挂饰",
+    "name": "商周六边形铜挂饰",
+    "englishName": "Bronze Pendant",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 4.8，宽 2.87，厚 0.23（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "挂饰",
+    "form": "铜片扁平，外缘由六段边线围成。正面微凸，顶端的环形钮已有残损，背面比正面粗糙。",
+    "pattern": "主体呈六边形，边角转折清楚。上方的小钮突出器身，仍能看出原有悬挂部位。",
+    "craft": "资料暂缺",
+    "interpretation": "金沙还出土过圆形、多边形等不同形式的挂饰。此件的外缘和环钮可与其他挂饰对照。馆方两版宽度精度不同，档案保留两种读数。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b3.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周六边形铜挂饰 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121900916.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 4 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周六边形铜挂饰",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000156"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Pendant",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 4 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "中文图录记宽 2.87 厘米，英文图录保留一位小数，记作 2.9 厘米。",
+    "photo": {
+      "sha": "f752a55e4c0d27a0f12bb900ae0f5cb01ee430c936757abe1500182ca14beaeb",
+      "width": 303,
+      "height": 513,
+      "effective": 513,
+      "bounds": [
+        0,
+        0,
+        303,
+        513
+      ],
+      "resource": "303 × 513 px · 有效长边 513 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 4.8 厘米 · 宽 2.9 厘米 · 厚 0.23 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000156",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b4": {
+    "id": "b4",
+    "displayName": "无首铜人形器",
+    "name": "商周铜人形器",
+    "englishName": "Bronze Human Figure",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 4.54，宽 1.37，高 10.35（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "人形器",
+    "form": "形象从肩部以下展开，上身瘦长，两臂下垂，腿短而向外分开，双足外展。铜片正面鼓起，背面内凹。",
+    "pattern": "胸部有一个大圆孔，两侧肩部及小腿接近足部的位置另有小孔。大小孔分布在不同高度。",
+    "craft": "资料暂缺",
+    "interpretation": "馆方名称为“铜人形器”。展览沿用“无首”描述现存形态，孔的位置和人体各部分的比例可以记录，头部原有的状态不由此确定。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b4.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜人形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121919537.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 5 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜人形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000064"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Human Figure",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 5 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "23cec53f334064588822760670125a172c2a22d139367b89e7b5f053258ae399",
+      "width": 250,
+      "height": 562,
+      "effective": 562,
+      "bounds": [
+        0,
+        0,
+        250,
+        562
+      ],
+      "resource": "250 × 562 px · 有效长边 562 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 4.54 厘米 · 宽 1.37 厘米 · 高 10.35 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000064",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b5": {
+    "id": "b5",
+    "displayName": "螺形铜器",
+    "name": "商周铜螺形器",
+    "englishName": "Snail-Shape Bronze Object",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "直径 8，高 1.6，厚 0.3（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "螺形器",
+    "form": "器体较薄，中央向上隆起，顶端收成尖突。外沿另有一个尖齿，与周围弧线围出三角形的转折。",
+    "pattern": "螺旋从中央向外展开。顺着隆起的弧面观察，连续的曲线一直延伸到外缘的开口。",
+    "craft": "表面一侧磨光。",
+    "interpretation": "图录取螺旋状的外形为名。其中央高、周缘低的结构，使旋纹同时具有平面上的方向和立体上的高差。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b5.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜螺形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121939150.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 6 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜螺形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000106"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Snail-Shape Bronze Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 6 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "dea72cd418c662585359801c02fe582ca5c04fa6b750030dcc88d6a38194ea2c",
+      "width": 552,
+      "height": 573,
+      "effective": 573,
+      "bounds": [
+        0,
+        0,
+        552,
+        573
+      ],
+      "resource": "552 × 573 px · 有效长边 573 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "高 1.6 厘米 · 宽 8 厘米 · 厚 0.3 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000106",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b6": {
+    "id": "b6",
+    "displayName": "方孔铜器",
+    "name": "商周铜方孔形器",
+    "englishName": "Bronze Square-holed Object",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 11.85，宽 8.50，高 0.92（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "方孔形器",
+    "form": "铜器近圆角梯形，中部开方孔，孔周向上突出成领。环面平阔，领的外壁斜直，外缘较规整。",
+    "pattern": "方孔的四条直边与圆转的外缘相接。孔周及背面比经过修整的正面粗糙。",
+    "craft": "环面与外缘经过修整，背面和孔缘留有较粗的表面。",
+    "interpretation": "方孔周围高出一圈窄领。把正背两面的修整程度放在一起看，精细的环面与较粗糙的背面形成了区别，器物的加工重点由此可见。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b6.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜方孔形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121954229.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 7 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜方孔形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000098"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Square-holed Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 7 项"
+      }
+    ],
+    "verification": "测量名称有异",
+    "notes": "0.92 厘米在中文图录中称高，英文图录称厚。测量名称依中文版。",
+    "photo": {
+      "sha": "01b7b7d04ed03c17ab62c4fcfaa454c51295d83688ff1e6f0e4288e1d7e5c89a",
+      "width": 368,
+      "height": 502,
+      "effective": 502,
+      "bounds": [
+        0,
+        0,
+        368,
+        502
+      ],
+      "resource": "368 × 502 px · 有效长边 502 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 11.85 厘米 · 宽 8.5 厘米 · 厚 0.92 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000098",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b7": {
+    "id": "b7",
+    "displayName": "喇叭形铜器",
+    "name": "商周铜喇叭形器",
+    "englishName": "Trumpet-Shape Bronze Object",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "底径 10.7，顶径 1.03，高 4.5，壁厚 0.24（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "喇叭形器",
+    "form": "器身中空，上端窄，向下逐渐敞开。腹壁薄，底边规整，顶端开孔。外壁光滑，内侧较粗。",
+    "pattern": "外壁为素面，内壁留有少量朱砂。由顶部和底部两个直径，可以读出器壁向外张开的程度。",
+    "craft": "外壁磨光。",
+    "interpretation": "形状相近的卷云纹金喇叭形器在腹壁镂空，铜器则保留连续的壁面。相似的器形在两种材料上有不同的表面处理。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b7.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周铜喇叭形器 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121975731.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 8 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周铜喇叭形器",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000093"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Trumpet-Shape Bronze Object",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 8 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "536083233660251e455d45ae3bb976015a0e5e491766ce131787ef9a0dffde30",
+      "width": 583,
+      "height": 582,
+      "effective": 583,
+      "bounds": [
+        0,
+        0,
+        583,
+        582
+      ],
+      "resource": "583 × 582 px · 有效长边 583 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 10.7 厘米 · 高 4.5 厘米 · 厚 0.24 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000093",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b8": {
+    "id": "b8",
+    "displayName": "三鸟纹有柄铜璧",
+    "name": "商周鸟纹带柄有领铜璧",
+    "englishName": "Bronze Bi with a Handle",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "通长 12.65，直径 10.35，孔径 4.05，高 2.92，壁厚 0.25，柄长 2.3，柄宽 1.95（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "有柄铜璧",
+    "form": "器身为圆环，中央穿孔，孔壁上凸成高领。外缘一端伸出短矩形柄，柄与圆孔构成清楚的方向轴。",
+    "pattern": "两面各有三只首尾相逐的飞鸟，钩喙、长冠、长颈，足与尾后伸。鸟纹位于孔壁与外缘两道同心弦纹之间。",
+    "craft": "两面均铸出鸟纹。",
+    "interpretation": "铜璧三鸟绕孔，金饰四鸟绕日。两者都借环形器面连续排列鸟纹。铜璧多出的短柄，还提示观察者留意器物的装配方式。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b8.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周鸟纹带柄有领铜璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/121912296.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 9 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周鸟纹带柄有领铜璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000066"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Bi with a Handle",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 9 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "有领铜璧本体的直径与带柄总长分列。总长见英文图录，柄长及柄宽见中文图录。",
+    "photo": {
+      "sha": "636920d40e29ff2773ff98ae2933288330e2ff1002431a6ae97f0aee405e7d68",
+      "width": 425,
+      "height": 513,
+      "effective": 513,
+      "bounds": [
+        0,
+        0,
+        425,
+        513
+      ],
+      "resource": "425 × 513 px · 有效长边 513 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 12.65 厘米 · 宽 10.35 厘米 · 高 2.92 厘米 · 厚 0.25 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000066",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b10": {
+    "id": "b10",
+    "displayName": "有领铜璧",
+    "name": "商周有领铜璧",
+    "englishName": "Bronze Collared Bi",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "直径 11，孔径 6.5，高 1.8（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "有领铜璧",
+    "form": "中央孔较大，孔壁高出环面，内侧下凹。剖面近 Y 形，平整窄环围绕着直立的领，外缘规整。",
+    "pattern": "器表素净，最突出的细节是中央短壁与平面之间的转折。",
+    "craft": "资料暂缺",
+    "interpretation": "有领玉璧和有领铜璧都在孔周抬高一圈。把孔径、器高与环面宽度分开记录，可以比较这种器形在铜、玉两类材料中的变化。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b10.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周有领铜璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12191452171.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 11 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周有领铜璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000109"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Collared Bi",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 11 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "d363d5061c7534f7debe858fc0adcb2d4865c4c9377466bd9224b01902063626",
+      "width": 558,
+      "height": 545,
+      "effective": 558,
+      "bounds": [
+        0,
+        0,
+        558,
+        545
+      ],
+      "resource": "558 × 545 px · 有效长边 558 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "高 1.8 厘米 · 宽 11 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000109",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "b13": {
+    "id": "b13",
+    "displayName": "齿缘铜戈",
+    "name": "商周连弧刃铜戈",
+    "englishName": "Bronze Dagger-Axe",
+    "group": "青铜器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "青铜",
+    "dimensions": "长 21.3，宽 5.17，厚 0.43（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "铜戈",
+    "form": "戈的前部狭长，尖锋后接中脊，近柄部有圆孔。刃缘呈连续弧形，后端为长方形的内。",
+    "pattern": "两边对称排布七组锯齿状小齿。器刃未开锋，馆方记录未见使用痕迹。",
+    "craft": "资料暂缺",
+    "interpretation": "依据未开锋的刃口和使用痕迹，馆方提出仪仗用途的解释。该观点来自器物细部的观察，不能据此确定它参加过哪一种仪式。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-b13.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周连弧刃铜戈 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12191832423.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 14 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 青铜器 / 商周连弧刃铜戈",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/199",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000100"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Bronze / Bronze Dagger-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/338",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 14 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "960fc701fc33c18176b673d923e7777c990008c22edb4bf507158981705e3300",
+      "width": 161,
+      "height": 658,
+      "effective": 658,
+      "bounds": [
+        0,
+        0,
+        161,
+        658
+      ],
+      "resource": "161 × 658 px · 有效长边 658 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 21.3 厘米 · 宽 5.17 厘米 · 厚 0.43 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000100",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/bronzebg"
+    }
+  },
+  "p0": {
+    "id": "p0",
+    "displayName": "敞口大陶瓮",
+    "name": "商周大口陶瓮",
+    "englishName": "Pottery Urn With Everted-Rim",
+    "group": "陶器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "泥质灰陶",
+    "dimensions": "口径 60，腹径 73.5，底径 18，高 103（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "陶瓮",
+    "form": "泥质灰陶，口沿外卷，器口敞开，肩部向下斜落。最大腹径位于器身上部，下腹逐渐收向小平底。",
+    "pattern": "器表素面，灰色陶胎局部呈黄褐色。口径、腹径和底径分别记录，可见腹部远宽于底部。",
+    "craft": "资料暂缺",
+    "interpretation": "英文图录记载，在房屋遗迹附近发现过多件这类大口陶瓮。这个位置描述的是同类器群，为了解聚落中的大型容器提供了背景。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-p0.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周大口陶瓮 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12192835931.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 1 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 陶器 / 商周大口陶瓮",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/200",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000975"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Pottery / Pottery Urn With Everted-Rim",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/339",
+        "fields": "英文题名、尺寸对读、图版、同类器与背景",
+        "date": "资料暂缺",
+        "locator": "英文列表第 1 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "按中文图录区分口径、腹径与底径，另列器高。",
+    "photo": {
+      "sha": "76811138f9cc03a4d2bd9f7b418a85509f09919eaff8013598d718c2a624cd66",
+      "width": 519,
+      "height": 707,
+      "effective": 707,
+      "bounds": [
+        0,
+        0,
+        519,
+        707
+      ],
+      "resource": "519 × 707 px · 有效长边 707 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "通高 103 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000975",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/potterybg"
+    }
+  },
+  "l0": {
+    "id": "l0",
+    "displayName": "木耜",
+    "name": "商周木耜",
+    "englishName": "Wooden Si",
+    "group": "漆木器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "木材（整木）",
+    "dimensions": "长 142，宽 17.0，厚 2.72（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "木质农具",
+    "form": "长柄呈圆柱形，向下连接梯形的宽大器身。器身前厚后薄，刃部略有缺损，整体轮廓近似长柄铲。",
+    "pattern": "通体呈米黄色，木纹清楚。由柄向刃可连续追踪木材的纤维方向。",
+    "craft": "取一块整木凿制，长柄与器身连为一体。",
+    "interpretation": "木耜是翻土用的农具。它与金沙出土的青铜器同见于古蜀遗址，表明在金属器物已被使用的时期，木材仍用于制作农业工具。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-l0.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周木耜 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218495297.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 1 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 漆木器 / 商周木耜",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/201",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000985"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Lacquer / Wooden Si",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/340",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 1 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "漆木器是馆方分类。图录记载整木凿制，未据展区名称推断髹漆。",
+    "photo": {
+      "sha": "08e61b42777c759f7fa2a3282a41c11bae3cb280e3ea9b2afd5e824ed3779fd2",
+      "width": 89,
+      "height": 739,
+      "effective": 739,
+      "bounds": [
+        0,
+        0,
+        89,
+        739
+      ],
+      "resource": "89 × 739 px · 有效长边 739 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 142 厘米 · 宽 17 厘米 · 厚 2.72 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000985",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/lacquerbg"
+    }
+  },
+  "t0": {
+    "id": "t0",
+    "displayName": "弦纹石磬",
+    "name": "商周小石磬",
+    "englishName": "Stone Chime",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "蛇纹石",
+    "dimensions": "长 76，宽 36.5，厚 3.5（厘米）",
+    "weight": "资料暂缺",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "石磬",
+    "form": "灰色石片，近不等边梯形，长边与短边相对。靠近顶部有一圆孔，孔径较小，周缘留有加工痕迹。",
+    "pattern": "石面有两道弦纹。两条细线沿器面延伸，与不规则的外缘形成区别。",
+    "craft": "孔壁保留从一侧管钻的痕迹。",
+    "interpretation": "磬是敲击发声的乐器。接近顶部的小孔可供悬系，孔壁既保存了制孔方法，也提示了石片悬挂时的方向。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t0.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周小石磬 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/1218414996.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 1 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周小石磬",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000872"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Chime",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 1 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "76 厘米在中文版记为长，英文版记为高。重量字段为 0，按缺失处理。",
+    "photo": {
+      "sha": "d69d685a47b9edde5638f8b1a257f99f73e0e4be1e14316d88ad39e8b88b3ca8",
+      "width": 617,
+      "height": 318,
+      "effective": 617,
+      "bounds": [
+        0,
+        0,
+        617,
+        318
+      ],
+      "resource": "617 × 318 px · 有效长边 617 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "高 76 厘米 · 宽 36.5 厘米 · 厚 3.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000872",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "t1": {
+    "id": "t1",
+    "displayName": "石虎",
+    "name": "商周石虎",
+    "englishName": "Stone Tiger",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "蛇纹岩",
+    "dimensions": "长 28，宽 8.88，高 20.03（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "虎形圆雕",
+    "form": "虎身伏地，昂首张口。正视虎口近方形，四角有突出的犬齿。由侧面观察，上下颌之间的开口又呈三角形。",
+    "pattern": "深色蛇纹岩中的浅色条带与虎斑相似。面部另有人工刻出的须线，刻纹和石料自身的纹理可以分别辨认。",
+    "craft": "圆雕成形，须部阴刻，喉部保留管钻痕。",
+    "interpretation": "同为虎形，石虎以整块石材雕出四面起伏，铜虎的背面则有环钮。材料、造型和背部结构透露出两种不同的陈设条件。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t1.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周石虎 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12183956320.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 2 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周石虎",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000854"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Tiger",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 2 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "英文图录两处使用高度标签。按中文图录分列长、宽、高，将圆雕移至工艺。",
+    "photo": {
+      "sha": "ff53dfb80bf3013d905d4508e4f396ad042793c7e5eb52c9956d6d32fbfc30da",
+      "width": 543,
+      "height": 422,
+      "effective": 543,
+      "bounds": [
+        0,
+        0,
+        543,
+        422
+      ],
+      "resource": "543 × 422 px · 有效长边 543 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 8.88 厘米 · 圆雕",
+      "change": "圆雕移至工艺并补齐长、宽、高",
+      "catalogKey": "000854",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "t2": {
+    "id": "t2",
+    "displayName": "菱格纹石钺",
+    "name": "商周石钺",
+    "englishName": "Stone Yue-Axe",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "砂岩",
+    "dimensions": "长 7.01，宽 5.50，厚 1.77（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "石钺",
+    "form": "灰色砂岩，平顶，有肩，两面略鼓。刃部向下伸成长舌形，末端呈圆弧，两侧磨出较平整的侧面。",
+    "pattern": "正面肩部饰一列斜方格，格内点缀圆圈。下方中央为三角形垂叶纹，两边各有双线波纹，背面素净。",
+    "craft": "石面刻纹，器身两侧经过磨整。",
+    "interpretation": "馆方英文图录将这件石钺与四川彭县竹瓦街窖藏出土的青铜钺作比较。肩部和舌形刃的轮廓相近，菱格与圆圈的安排又能帮助辨认这件石钺。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t2.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周石钺 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12184222379.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 3 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周石钺",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000870"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Yue-Axe",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版、同类器与背景",
+        "date": "资料暂缺",
+        "locator": "英文列表第 3 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "中文图录记长 7.01 厘米，英文版称高。英文所述 1980 年是彭县对比器的发现年，未列入本件档案。",
+    "photo": {
+      "sha": "449280410f0aa5e67b047b662a82ba2fd047dd87fb2a7408ab9ff52a0add3ec9",
+      "width": 383,
+      "height": 486,
+      "effective": 486,
+      "bounds": [
+        0,
+        0,
+        383,
+        486
+      ],
+      "resource": "383 × 486 px · 有效长边 486 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "高 7.01 厘米 · 宽 5.5 厘米 · 厚 1.77 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000870",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "t3": {
+    "id": "t3",
+    "displayName": "彩绘石蛇",
+    "name": "商周石蛇",
+    "englishName": "Stone Snake",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "砂岩",
+    "dimensions": "长 42.8，宽 11.33，高 6.5（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "蛇形圆雕",
+    "form": "蛇首略向上昂，呈三角形，口部张开。身躯弯曲呈 S 形，围出两个椭圆形的空隙，背脊从头后延伸至尾部。",
+    "pattern": "口腔和眼球涂朱，眼眶和瞳孔为黑色。眼后至颈部另有一道朱绘弧线，色彩集中在头部。",
+    "craft": "石雕成形，局部施以红、黑色彩绘。",
+    "interpretation": "馆方记录，金沙石蛇曾与石虎、石人或玉器和金器一起出土。这些是同类器物的组合情况，为讨论石蛇与祭祀活动的联系提供了线索。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t3.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周石蛇 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12183812408.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 4 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周石蛇",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000865"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Snake",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 4 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "532acd89c4353c8cfb8d0da3eb98e815faea7ac75188c269ba22201be0dc3f46",
+      "width": 624,
+      "height": 439,
+      "effective": 624,
+      "bounds": [
+        0,
+        0,
+        624,
+        439
+      ],
+      "resource": "624 × 439 px · 有效长边 624 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 42.8 厘米 · 宽 11.33 厘米 · 高 6.5 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000865",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "t4": {
+    "id": "t4",
+    "displayName": "朱砂纹石璋",
+    "name": "商周石璋",
+    "englishName": "Stone Zhang",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "蛇纹石化橄榄岩",
+    "dimensions": "长 53.8，宽 11.06，厚 1.44（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "石璋",
+    "form": "石料呈黑色，器身狭长，前宽后窄，中部束腰。两端刃尖高低不同，中间成凹弧，后接长方形柄。",
+    "pattern": "阑部可见兽首和成组的阶梯状齿饰。凹弦纹在其间横向排列，英文图录另记有朱砂痕迹。",
+    "craft": "器身保留切割面和自然断面，刃口细磨，阑部阴刻。",
+    "interpretation": "石璋的刃、阑和柄都能与玉璋逐一比较。器身保留粗面而刃部细磨，说明同一器物上不同部位的加工投入有别。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t4.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周石璋 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12184416376.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 5 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周石璋",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000890"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Zhang",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 5 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "53.8 厘米在中文版记为长，在英文版记为高。按中文版著录。",
+    "photo": {
+      "sha": "f325898494e5dbb19854ec75292b760cdc3adb55f766e8c8980987cc3c1273a0",
+      "width": 120,
+      "height": 597,
+      "effective": 597,
+      "bounds": [
+        0,
+        0,
+        120,
+        597
+      ],
+      "resource": "120 × 597 px · 有效长边 597 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "高 53.8 厘米 · 宽 11.06 厘米 · 厚 1.44 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000890",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "t5": {
+    "id": "t5",
+    "displayName": "砂岩石龟",
+    "name": "商周石鳖",
+    "englishName": "Stone Turtle",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "砂岩",
+    "dimensions": "长 10.8，宽 8.9，厚 2.7（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "鳖形石雕",
+    "form": "砂岩雕成，躯体圆厚，背部隆起，腹部平坦。三角形的头部向前探出，四肢短小，向身体两侧收拢。",
+    "pattern": "头与四肢从椭圆状的躯体边缘略微伸出。背腹曲面的变化构成了主要造型。",
+    "craft": "整件石雕经打磨。",
+    "interpretation": "这件石雕以低伏的姿势表现水生动物。与金沙出土的石蛇、石虎一起看，可以比较工匠怎样用不同的石料和轮廓表现动物的姿态。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t5.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周石鳖 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12184542753.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 6 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周石鳖",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000864"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Turtle",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 6 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "中文图录题名“商周石鳖”，原展览题名“砂岩石龟”。两名均可检索。",
+    "photo": {
+      "sha": "9754fa17f9c3b23d3cfa77214c4a15abbc82983a9d8f5019da9416ad60da7929",
+      "width": 406,
+      "height": 503,
+      "effective": 503,
+      "bounds": [
+        0,
+        0,
+        406,
+        503
+      ],
+      "resource": "406 × 503 px · 有效长边 503 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "长 10.8 厘米 · 宽 8.9 厘米 · 厚 2.7 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000864",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "t6": {
+    "id": "t6",
+    "displayName": "石璧",
+    "name": "商周石璧",
+    "englishName": "Stone Bi",
+    "group": "石器",
+    "site": "金沙遗址",
+    "period": "商周",
+    "material": "蛇绿岩",
+    "dimensions": "直径 10.3，孔径 4.17，厚 1.06（厘米）",
+    "weight": "暂未核实",
+    "excavatedAt": "四川成都金沙遗址",
+    "excavatedOn": "资料暂缺",
+    "accessionedOn": "资料暂缺",
+    "category": "石璧",
+    "form": "黑色石料，器身扁平，轮廓近圆形，中央开一较大的圆孔。孔壁与外缘之间的环面较宽，外缘修整规整。",
+    "pattern": "石面可见一道色泽较浅的天然纹脉，在孔口处中断。它与加工形成的内外两道圆弧相交。",
+    "craft": "中孔有单面管钻痕，环面和外缘经过磨整。",
+    "interpretation": "石璧与玉璧都需要从片状材料中取得圆孔。石璧孔壁上保留的钻痕，使制孔方向成为可以直接核查的工艺信息。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-t6.webp",
+    "imageSource": {
+      "author": "成都金沙遗址博物馆",
+      "title": "商周石璧 · 馆藏图版",
+      "platform": "英文馆藏图录",
+      "url": "https://www.jinshasitemuseum.com/steponview/files/2018/11/12184817169.png",
+      "fields": "藏品主图、外观观察",
+      "date": "资料暂缺",
+      "locator": "英文列表第 7 项"
+    },
+    "textSources": [
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "馆藏文物 · 石器 / 商周石璧",
+        "platform": "中文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/node/202",
+        "fields": "题名、年代、材质、尺寸、器形、装饰、发掘记录、工艺",
+        "date": "资料暂缺",
+        "locator": "图录定位码 000883"
+      },
+      {
+        "author": "成都金沙遗址博物馆",
+        "title": "Collections · Stone / Stone Bi",
+        "platform": "英文馆藏图录",
+        "url": "https://www.jinshasitemuseum.com/site-75/node/341",
+        "fields": "英文题名、尺寸对读、图版",
+        "date": "资料暂缺",
+        "locator": "英文列表第 7 项"
+      }
+    ],
+    "verification": "已比对馆方图录",
+    "notes": "",
+    "photo": {
+      "sha": "dae425a9fe83b60c63f2ffbf3daa64af483498077daf3832351a1646163f1867",
+      "width": 553,
+      "height": 561,
+      "effective": 561,
+      "bounds": [
+        0,
+        0,
+        553,
+        561
+      ],
+      "resource": "553 × 561 px · 有效长边 561 px",
+      "priority": "优先补拍",
+      "supplement": "优先补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "宽 10.3 厘米 · 厚 1.06 厘米",
+      "change": "按馆方题名和测量项分别著录",
+      "catalogKey": "000883",
+      "catalogData": "https://www.jinshasitemuseum.com/Treasure/GetWenwuList/stonebg"
+    }
+  },
+  "s19": {
+    "id": "s19",
+    "displayName": "一号青铜神树",
+    "name": "一号青铜神树",
+    "englishName": "暂未核实",
+    "group": "三星堆特展",
+    "site": "三星堆遗址",
+    "period": "商代",
+    "material": "青铜",
+    "dimensions": "现存高约 4 米",
+    "weight": "资料暂缺",
+    "excavatedAt": "四川广汉三星堆遗址二号祭祀坑",
+    "excavatedOn": "1986 年",
+    "accessionedOn": "资料暂缺",
+    "category": "青铜神树",
+    "form": "山形基座上立主干，主干向外分出三层树枝，每层三枝，枝端分为向上伸展和向下垂落的部分。树旁另有一条龙。",
+    "pattern": "九只鸟分别立于向上的果实上。龙身沿树干一侧垂下，穿过层层横出的枝条。树顶和部分龙身残缺。",
+    "craft": "资料暂缺",
+    "interpretation": "一号神树以分层的枝干安排九只栖鸟，金沙金饰以环形金箔安排四只飞鸟。两件器物呈现鸟在古蜀造型中的不同位置与姿态。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-s19.jpg",
+    "imageSource": {
+      "author": "Tyg728",
+      "title": "Ⅰ号大型青铜神树.jpg",
+      "platform": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ⅰ号大型青铜神树.jpg",
+      "fields": "主图、图像观察 · CC BY-SA 4.0 · 摄于 2016-11-22",
+      "date": "2016-12-22",
+      "locator": "日期为文件页首发日"
+    },
+    "textSources": [
+      {
+        "author": "宝鸡市文物局",
+        "title": "首批禁止出国（境）展览文物——商青铜神树",
+        "platform": "宝鸡市文物局",
+        "url": "https://wwj.baoji.gov.cn/col1892/col17273/202504/t20250407_1136602.html",
+        "fields": "一号神树定名、年代、出土、尺寸、形态",
+        "date": "2025-04-07",
+        "locator": ""
+      },
+      {
+        "author": "中国网",
+        "title": "Process of Discoveries and Excavation",
+        "platform": "Historical Wonders of Sanxingdui",
+        "url": "https://www.china.org.cn/e-sanxingdui/jingtai/4.htm",
+        "fields": "遗址、二号坑出土记录与发掘年份",
+        "date": "资料暂缺",
+        "locator": ""
+      },
+      {
+        "author": "中国网",
+        "title": "Collections of Sanxingdui",
+        "platform": "Historical Wonders of Sanxingdui",
+        "url": "https://www.china.org.cn/e-sanxingdui/jingtai/7.htm",
+        "fields": "器名、材质、形态、装饰、高度对读",
+        "date": "资料暂缺",
+        "locator": "青铜神树"
+      }
+    ],
+    "verification": "高度取约数",
+    "notes": "宝鸡市文物局记高 396 厘米，中国网记高 395 厘米，故只取约数。英文标题存在拼写差异。1986 年为出土年。",
+    "photo": {
+      "sha": "8c475c55d85ad0b256597eb04e2f642fa820607be6ab4b6e00d4d1fd6f466e23",
+      "width": 500,
+      "height": 667,
+      "effective": 667,
+      "bounds": [
+        0,
+        0,
+        500,
+        667
+      ],
+      "resource": "500 × 667 px · 有效长边 667 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "现存高度近 4 米 · 1986 年出土",
+      "change": "出土年份移出尺寸栏",
+      "catalogKey": "资料暂缺",
+      "catalogData": ""
+    }
+  },
+  "s16": {
+    "id": "s16",
+    "displayName": "青铜大立人像",
+    "name": "青铜大立人像",
+    "englishName": "Bronze Man",
+    "group": "三星堆特展",
+    "site": "三星堆遗址",
+    "period": "暂未核实",
+    "material": "青铜",
+    "dimensions": "通高 262 厘米，人像高 172 厘米，底座高 90 厘米",
+    "weight": "180 千克",
+    "excavatedAt": "四川广汉三星堆遗址二号祭祀坑",
+    "excavatedOn": "1986 年（二号坑发掘年）",
+    "accessionedOn": "资料暂缺",
+    "category": "青铜立人像",
+    "form": "立人像与高座构成上下两部分。人物头戴高冠，赤足立在方座上，两臂曲屈，双手一高一低向前环握，掌心留有空隙。",
+    "pattern": "高冠边缘饰兽纹，衣服分层，腰间束带。中国网图录记载衣上有龙、鸟与虫形纹样，足踝还可见环形装饰。",
+    "craft": "资料暂缺",
+    "interpretation": "人像从头冠到赤足高 172 厘米，高座又把人物抬升了 90 厘米。仰视时，向前伸出的两手最接近观者。手掌围合的空隙因而格外醒目。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-s16.jpg",
+    "imageSource": {
+      "author": "momo",
+      "title": "Bronze Standing Figure.jpg",
+      "platform": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_Standing_Figure.jpg",
+      "fields": "主图、图像观察 · CC BY 2.0 · 摄于 2011-08-16 · Tillman 于 2019 年裁切",
+      "date": "2013-10-02",
+      "locator": "日期为文件页首发日"
+    },
+    "textSources": [
+      {
+        "author": "中国网",
+        "title": "Process of Discoveries and Excavation",
+        "platform": "Historical Wonders of Sanxingdui",
+        "url": "https://www.china.org.cn/e-sanxingdui/jingtai/4.htm",
+        "fields": "遗址、二号坑出土记录与发掘年份",
+        "date": "资料暂缺",
+        "locator": ""
+      },
+      {
+        "author": "中国网",
+        "title": "Collections of Sanxingdui",
+        "platform": "Historical Wonders of Sanxingdui",
+        "url": "https://www.china.org.cn/e-sanxingdui/jingtai/7.htm",
+        "fields": "器名、材质、形态、装饰、尺寸与重量",
+        "date": "资料暂缺",
+        "locator": "Bronze Man"
+      }
+    ],
+    "verification": "器物年代暂未核实",
+    "notes": "按中国网图录分列立人、底座与通高。发掘年份据二号祭祀坑记录，未用坑的年代代替器物年代。",
+    "photo": {
+      "sha": "18d0284e59edacfc5864c7d88e9dfd9e31d9cf500d68d911338d406119cd5351",
+      "width": 505,
+      "height": 1545,
+      "effective": 1545,
+      "bounds": [
+        0,
+        0,
+        505,
+        1545
+      ],
+      "resource": "505 × 1545 px · 有效长边 1545 px",
+      "priority": "大图展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "连座通高约 2.62 米 · 人像高约 1.72 米",
+      "change": "分列器物与二号坑记录",
+      "catalogKey": "资料暂缺",
+      "catalogData": ""
+    }
+  },
+  "s10": {
+    "id": "s10",
+    "displayName": "青铜纵目面具",
+    "name": "青铜纵目面具",
+    "englishName": "Bronze Vertical Mask",
+    "group": "三星堆特展",
+    "site": "三星堆遗址",
+    "period": "暂未核实",
+    "material": "青铜",
+    "dimensions": "暂未核实",
+    "weight": "资料暂缺",
+    "excavatedAt": "四川广汉三星堆遗址二号祭祀坑",
+    "excavatedOn": "1986 年（二号坑发掘年）",
+    "accessionedOn": "资料暂缺",
+    "category": "青铜面具",
+    "form": "眉梢上扬，眼眶宽长，两眼呈中空柱形，从面部向前伸出。双耳向两侧展开，嘴角略微上挑，额部中央有方孔。",
+    "pattern": "眼周隆起的线条与眉弓相连，耳缘向上翻展。双耳强调横向宽度，突出的眼柱则把面部轮廓引向前方。",
+    "craft": "资料暂缺",
+    "interpretation": "“纵目”指双眼向前伸出的造型。正面看，双耳展开了脸部的宽度。转向侧面，眼柱又使视线从面部伸向前方。两个方向合在一起，才显出这件面具的体量。",
+    "image": "https://wusiqi205-star.github.io/jinsha-sun-and-birds/images/collection-s10.jpg",
+    "imageSource": {
+      "author": "Tyg728",
+      "title": "青铜纵目面具B.jpg",
+      "platform": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:青铜纵目面具B.jpg",
+      "fields": "主图、图像观察 · CC BY-SA 4.0 · 摄于 2016-11-22",
+      "date": "2016-12-22",
+      "locator": "日期为文件页首发日"
+    },
+    "textSources": [
+      {
+        "author": "中国网",
+        "title": "Process of Discoveries and Excavation",
+        "platform": "Historical Wonders of Sanxingdui",
+        "url": "https://www.china.org.cn/e-sanxingdui/jingtai/4.htm",
+        "fields": "遗址、二号坑出土记录与发掘年份",
+        "date": "资料暂缺",
+        "locator": ""
+      },
+      {
+        "author": "中国网",
+        "title": "Collections of Sanxingdui",
+        "platform": "Historical Wonders of Sanxingdui",
+        "url": "https://www.china.org.cn/e-sanxingdui/jingtai/7.htm",
+        "fields": "器名、材质、形态、装饰、面具类型",
+        "date": "资料暂缺",
+        "locator": "Bronze Vertical Mask"
+      }
+    ],
+    "verification": "单件尺寸暂未核实",
+    "notes": "原尺寸栏所列二号祭祀坑为出土地点。中国网给出的尺寸对应最大一件，尚不能与这张图版唯一对应。出土年据二号坑发掘记录。",
+    "photo": {
+      "sha": "1064ebc4db21b48eda95e9cf6c984484dc82f4f070a6074f96b836f588020539",
+      "width": 960,
+      "height": 720,
+      "effective": 960,
+      "bounds": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "resource": "960 × 720 px · 有效长边 960 px",
+      "priority": "常规展示",
+      "supplement": "建议补充细节图",
+      "maxScale": 1.0
+    },
+    "audit": {
+      "oldSize": "三星堆遗址二号祭祀坑出土",
+      "change": "出土地点移出尺寸栏",
+      "catalogKey": "资料暂缺",
+      "catalogData": ""
+    }
+  }
+}
